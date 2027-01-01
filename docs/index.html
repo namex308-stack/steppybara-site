@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self' 'sha256-oNhjntDhTNp8LrRN3ozjom9PvuEo3O+752vosxRA2tQ='; style-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; worker-src 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Steppybara — A Walking Companion That Grows With Your Steps</title>
+  <link rel="canonical" href="https://steppybara.site/" />
+  <link rel="alternate" hreflang="en" href="https://steppybara.site/" />
+  <link rel="alternate" hreflang="ar" href="https://steppybara.site/ar/" />
+  <link rel="alternate" hreflang="x-default" href="https://steppybara.site/" />
+  <meta name="description" content="An emotional Android walking companion: genuine steps read locally via Health Connect permanently grow Mochi through 8 lifetime stages that never regress. No accounts, no ads. Coming soon on Google Play." />
+  <meta name="author" content="Steppybara" />
+  <meta name="application-name" content="Steppybara" />
+  <meta
+    name="robots"
+    content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  />
+  <meta name="theme-color" content="#1F6E43" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Steppybara" />
+  <meta property="og:url" content="https://steppybara.site/" />
+  <meta property="og:title" content="Steppybara — A Walking Companion That Grows With Your Steps" />
+  <meta property="og:description" content="An emotional Android walking companion: genuine steps read locally via Health Connect permanently grow Mochi through 8 lifetime stages that never regress. No accounts, no ads. Coming soon on Google Play." />
+  <meta property="og:image" content="https://steppybara.site/assets/portrait_7249d7e2.webp" />
+  <meta property="og:image:alt" content="Steppybara 3D Capybara companion mascot" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Steppybara — A Walking Companion That Grows With Your Steps" />
+  <meta name="twitter:description" content="An emotional Android walking companion: genuine steps read locally via Health Connect permanently grow Mochi through 8 lifetime stages that never regress. No accounts, no ads. Coming soon on Google Play." />
+  <meta name="twitter:image" content="https://steppybara.site/assets/portrait_7249d7e2.webp" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Steppybara",
+      "url": "https://steppybara.site/",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Steppybara",
+      "operatingSystem": "Android",
+      "applicationCategory": "HealthApplication",
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
+      "description": "An emotional Android walking companion: genuine steps read locally via Health Connect permanently grow Mochi through 8 lifetime stages that never regress. No accounts, no ads. Coming soon on Google Play.",
+      "featureList": [
+        "Google Health Connect READ_STEPS, read on-device",
+        "8 permanent lifetime stages: 0, 25,000, 100,000, 250,000, 500,000, 1,000,000 (Golden Meadow), 2,000,000 (Sunlit Champion), 5,000,000 (Legend of the Path)",
+        "No accounts, no ads, no health-data upload",
+        "English LTR and Arabic RTL"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does Steppybara count my daily steps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Steppybara reads your authoritative daily step count directly from Google Health Connect using the read-only READ_STEPS permission, keeping battery drain minimal reading locally from your phone or compatible wearable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Steppybara truly offline and account-free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Android app omits android.permission.INTERNET completely from its manifest, requires no sign-up or login, contains zero ads or analytics SDKs, and never sends data off your phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my Capybara evolution stage regress?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Evolution is based on lifetime steps and is permanent—once you unlock a stage, Mochi never regresses. Daily goals and poses are separate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Steppybara support Arabic RTL and Western numerals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The app and this website offer separate English (LTR) and Arabic (RTL) pages while preserving clear Western 0–9 numerals across step counts and stage thresholds."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  
+  
+
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="Steppybara Blog RSS" href="rss.xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Enterprise Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Steppybara Home">
+        <div class="brand-avatar-wrap">
+          <img decoding="async"
+            src="assets/portrait_7249d7e2.webp"
+            alt="Steppybara mascot portrait"
+            class="brand-icon"
+            width="40"
+            height="40"
+          />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Steppybara</span>
+          <span class="brand-tag">Offline Step Companion</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-controls="nav-explore-menu">
+            <span>Explore</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" id="nav-explore-menu" hidden>
+            <a href="#demo"><strong>Product Demo</strong><span>Watch Mochi &amp; walking poses</span></a>
+            <a href="#screens"><strong>App Screens</strong><span>5 calm, offline-first views</span></a>
+            <a href="#features"><strong>Architecture</strong><span>Battery &amp; manifest privacy</span></a>
+            <a href="#stages"><strong>8 Evolution Stages</strong><span>Interactive lifetime simulator</span></a>
+            <a href="#faq"><strong>FAQ</strong><span>Quick answers for walkers</span></a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-controls="nav-trust-menu">
+            <span>Privacy &amp; Trust</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" id="nav-trust-menu" hidden>
+            <a href="#data-safety"><strong>Data Safety Matrix</strong><span>Zero data collected or shared</span></a>
+            <a href="privacy.html" data-open-privacy="true"><strong>Privacy Quick View</strong><span>Read summary modal now</span></a>
+            <a href="health-connect-disclosure.html"><strong>Health Connect</strong><span>READ_STEPS Limited Use</span></a>
+            <a href="data-deletion.html"><strong>Data Deletion</strong><span>Local reset &amp; revocation</span></a>
+            <a href="terms.html"><strong>Terms of Service</strong><span>License &amp; availability</span></a>
+          </div>
+        </div>
+
+        <a href="blog/index.html">Blog</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="lang-toggle" href="ar/index.html" hreflang="ar" lang="ar" aria-label="Switch language to Arabic">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <span>العربية</span>
+        </a>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-links">
+        <details class="mobile-drawer-group" open>
+          <summary>Explore</summary>
+          <div class="mobile-drawer-sublinks">
+            <a href="#demo">Demo</a>
+            <a href="#screens">Screens</a>
+            <a href="#features">Architecture</a>
+            <a href="#stages">8 Stages</a>
+            <a href="#faq">FAQ</a>
+          </div>
+        </details>
+        <details class="mobile-drawer-group">
+          <summary>Privacy &amp; Trust</summary>
+          <div class="mobile-drawer-sublinks">
+            <a href="#data-safety">Data Safety</a>
+            <a href="privacy.html" data-open-privacy="true">Privacy Policy</a>
+            <a href="health-connect-disclosure.html">Health Connect Disclosure</a>
+            <a href="data-deletion.html">Data Deletion</a>
+            <a href="terms.html">Terms of Service</a>
+          </div>
+        </details>
+        <a href="blog/index.html">Blog</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Executive Hero Section -->
+    <section class="hero-section">
+      <div class="hero-ambient-grid" aria-hidden="true"></div>
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="hero-pill">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span>Offline • Google Health Connect • Zero Accounts</span>
+          </div>
+
+          <h1 class="hero-title">Walk, watch Mochi grow with you, stay private.</h1>
+
+          <p class="hero-subtitle">An emotional walking companion: your genuine steps, read locally through Google Health Connect, permanently grow Mochi through 8 lifetime stages that never regress — no accounts, no ads, and your health data stays on your device.</p>
+
+          <div class="hero-cta-group">
+            <a class="btn btn-primary play-badge-btn" data-play-cta role="button" tabindex="0" aria-disabled="true">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.803 2.802-9.95 5.654 7.147-8.456zm3.924-1.693l2.323 1.32c.836.475.836 1.677 0 2.152l-2.323 1.32-3.09-3.09 3.09-1.702zM7.703 2.487l9.95 5.654-2.803 2.802-7.147-8.456z"/>
+              </svg>
+              <span class="play-badge-copy">
+                <small>Android • Health Connect</small>
+                <strong>Coming Soon on Google Play</strong>
+              </span>
+            </a>
+
+            <a href="#demo" class="btn btn-secondary">
+              <span class="btn-play-circle" aria-hidden="true">
+                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 4 20 12 6 20 6 4"/>
+                </svg>
+              </span>
+              <span>Watch App Demo</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics-bar">
+            <div class="metric-item">
+              <strong class="num-ltr" data-count-up="0">0</strong>
+              <span>Accounts Required</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong class="num-ltr" data-count-up="8">8</strong>
+              <span>Evolution Stages</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong class="num-ltr" data-count-up="100" data-count-suffix="%">100%</strong>
+              <span>On-Device Privacy</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flagship Hero Interactive Device Showcase -->
+        <div class="hero-visual reveal">
+          <div class="hero-device-stage">
+            <div class="floating-badge floating-badge-top" aria-hidden="true">
+              <span class="status-pulse"></span>
+              <span>Health Connect, read locally</span>
+            </div>
+
+            <div class="phone-mockup hero-phone" aria-label="Steppybara main app screen preview">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <div class="app-status-bar">
+                  <span class="num-ltr">09:41</span>
+                  <span class="offline-pill">
+                    <svg class="ui-icon ui-icon-xxs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2"/>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                    <span>Offline Safe</span>
+                  </span>
+                </div>
+
+                <div class="app-header-row">
+                  <div>
+                    <span class="app-mini-label">Lifetime</span>
+                    <h2 class="app-mini-title">Mochi</h2>
+                  </div>
+                  <span class="stage-pill num-ltr" id="hero-stage-badge">Stage 6 / 8</span>
+                </div>
+
+                <div class="hero-capy-card">
+                  <div class="capy-studio-well">
+                    <img decoding="async"
+                      id="hero-stage-img"
+                      src="assets/orange_ba5d2a7b.webp"
+                      alt="Steppybara 3D Capybara companion balancing citrus"
+                      class="hero-capy-art"
+                      width="244"
+                      height="244"
+                      fetchpriority="high"
+                    />
+                  </div>
+                  <span class="walking-pose-chip" id="hero-pose-label">Golden Meadow</span>
+                </div>
+
+                <div class="step-progress-card">
+                  <div class="step-numbers-row">
+                    <div class="step-ring-meta">
+                      <svg class="ring-svg" viewBox="0 0 44 44" aria-hidden="true">
+                        <circle class="ring-bg" cx="22" cy="22" r="18"></circle>
+                        <circle class="ring-fg" id="hero-ring-fg" cx="22" cy="22" r="18" stroke-dasharray="113.1" stroke-dashoffset="90.5"></circle>
+                      </svg>
+                      <div>
+                        <span class="step-count num-ltr" id="hero-step-count">1,000,000</span>
+                        <span class="step-goal num-ltr">/ 5,000,000 lifetime steps</span>
+                      </div>
+                    </div>
+                    <span class="pct-badge num-ltr" id="hero-pct-badge">20%</span>
+                  </div>
+
+                  <div class="progress-track" aria-hidden="true">
+                    <div class="progress-fill progress-fill-20" id="hero-progress-fill"></div>
+                  </div>
+
+                  <div class="app-dropdown" data-dropdown>
+                    <button type="button" class="app-dropdown-btn" id="hero-stage-dropdown-btn" aria-expanded="false" aria-controls="hero-stage-dropdown-menu">
+                      <span id="hero-stage-dropdown-label">Preview Stage 6: Golden Meadow</span>
+                      <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="app-dropdown-menu" id="hero-stage-dropdown-menu" hidden>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="0" data-preview-stage="1" data-preview-img="assets/sleep_a_3a38b74a.webp"><span>Stage 1 — Little Pebble</span><small class="num-ltr">0</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="25000" data-preview-stage="2" data-preview-img="assets/sleep_b_e0ef7a92.webp"><span>Stage 2 — Curious Walker</span><small class="num-ltr">25k</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="100000" data-preview-stage="3" data-preview-img="assets/chill_side_e6fe0e9e.webp"><span>Stage 3 — Park Stroller</span><small class="num-ltr">100k</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="250000" data-preview-stage="4" data-preview-img="assets/idle_stand_fde3e00b.webp"><span>Stage 4 — Happy Trotter</span><small class="num-ltr">250k</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="500000" data-preview-stage="5" data-preview-img="assets/walk_9ef9ecc5.webp"><span>Stage 5 — Trail Hiker</span><small class="num-ltr">500k</small></button>
+                      <button type="button" class="app-dropdown-item is-active" data-preview-steps="1000000" data-preview-stage="6" data-preview-img="assets/orange_ba5d2a7b.webp"><span>Stage 6 — Golden Meadow</span><small class="num-ltr">1M</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="2000000" data-preview-stage="7" data-preview-img="assets/run_a_9320a3e0.webp"><span>Stage 7 — Sunlit Champion</span><small class="num-ltr">2M</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="5000000" data-preview-stage="8" data-preview-img="assets/flex_0ea2edb8.webp"><span>Stage 8 — Legend of the Path</span><small class="num-ltr">5M</small></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge-bottom" aria-hidden="true">
+              <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <span class="num-ltr">0 KB Sent to Cloud</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. App Demo Video Section -->
+    <section class="section demo-section" id="demo">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Product Walkthrough</span>
+          <h2 class="section-title">Watch Steppybara In Action</h2>
+          <p class="section-subtitle">Preview real-time walking animations, Health Connect step reading, and joyful Capybara evolutions.</p>
+        </div>
+
+        <div class="demo-grid reveal">
+          <div class="demo-player-card">
+            <!-- Demo video -->
+            <div class="demo-frame" id="demo-mp4-pane">
+              <video
+                id="demo-video-el"
+                class="demo-video"
+                controls
+                playsinline
+                preload="none" width="1280" height="720"
+                poster="assets/demo-poster.png"
+              >
+                <source src="assets/demo.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <details class="demo-summary">
+              <summary>Video summary</summary>
+              <p>The demo shows Mochi, the walking companion, the 8 permanent growth stages, and the main app screens. The app is not yet published; the video is illustrative.</p>
+              <p><a href="https://youtube.com/@steppybara?si=7d97b-xMPjTtLM-K" data-social="youtube" target="_blank" rel="noopener noreferrer" class="safety-link">Watch on YouTube (@steppybara) →</a></p>
+            </details>
+          </div>
+            <!-- Demo Captions -->
+          <div class="demo-captions">
+            <article class="caption-card">
+              <div class="caption-num num-ltr">01</div>
+              <div>
+                <h3>Real-Time Walking Poses</h3>
+                <p>Your Capybara shifts smoothly between resting, strolling, and joyful stride poses powered strictly by on-device accelerometer movement.</p>
+              </div>
+            </article>
+
+            <article class="caption-card">
+              <div class="caption-num num-ltr">02</div>
+              <div>
+                <h3>Authoritative Daily Step Goal</h3>
+                <p>Reads accurate step totals from Google Health Connect so every step from your phone or wearable counts toward the daily goal you choose.</p>
+              </div>
+            </article>
+
+            <article class="caption-card">
+              <div class="caption-num num-ltr">03</div>
+              <div>
+                <h3>Non-Regressing Evolution Milestones</h3>
+                <p>Celebrate unlocking each of the 8 Capybara forms as your lifetime steps grow—evolution is permanent and never regresses.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. App Screens Showcase Gallery -->
+    <section class="section screens-section" id="screens">
+      <div class="container">
+        <div class="screens-header reveal">
+          <div>
+            <span class="section-eyebrow">Interface Tour</span>
+            <h2 class="section-title">Every Screen Crafted for Calm Focus</h2>
+            <p class="section-subtitle">Explore all 5 core screens—from the live Health Connect dashboard and 8 growth stages to local stats and offline share cards.</p>
+          </div>
+
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" id="carousel-prev" aria-label="Previous screen">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6"/>
+              </svg>
+            </button>
+            <button type="button" class="carousel-btn" id="carousel-next" aria-label="Next screen">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="screens-track" id="screens-track" tabindex="0" aria-label="App screens gallery">
+          <!-- Screen 1: Today Dashboard -->
+          <article class="screen-slide" data-slide-index="0">
+            <div class="phone-mockup gallery-phone">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen screenshot-slot">
+                <img decoding="async"
+                  src="assets/screen-home.png"
+                  alt="Steppybara Today Dashboard screen"
+                  class="screenshot-img"
+                  width="270" height="480"
+                  loading="lazy"
+                />
+                
+              </div>
+            </div>
+            <div class="screen-meta">
+              <h3>Today Dashboard</h3>
+              <p>Live Health Connect step ring, daily goal progress, and animated walking Capybara.</p>
+            </div>
+          </article>
+
+          <!-- Screen 2: 8 Evolution Stages -->
+          <article class="screen-slide" data-slide-index="1">
+            <div class="phone-mockup gallery-phone">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen screenshot-slot">
+                <img decoding="async"
+                  src="assets/screen-evolution.png"
+                  alt="Steppybara 8 Evolution Stages screen"
+                  class="screenshot-img"
+                  width="270" height="480"
+                  loading="lazy"
+                />
+                
+              </div>
+            </div>
+            <div class="screen-meta">
+              <h3>8 Evolution Stages</h3>
+              <p>Unlockable Capybara gallery showing permanent milestones from 0 to 5,000,000 lifetime steps.</p>
+            </div>
+          </article>
+
+          <!-- Screen 3: Stats & History -->
+          <article class="screen-slide" data-slide-index="2">
+            <div class="phone-mockup gallery-phone">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen screenshot-slot">
+                <img decoding="async"
+                  src="assets/screen-stats.png"
+                  alt="Steppybara Stats and History screen"
+                  class="screenshot-img"
+                  width="270" height="480"
+                  loading="lazy"
+                />
+                
+              </div>
+            </div>
+            <div class="screen-meta">
+              <h3>Stats &amp; History</h3>
+              <p>7-day and 30-day local step charts, streaks, and personal best days. Streaks never affect Mochi's permanent stage.</p>
+            </div>
+          </article>
+
+          <!-- Screen 4: Settings & Notifications -->
+          <article class="screen-slide" data-slide-index="3">
+            <div class="phone-mockup gallery-phone">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen screenshot-slot">
+                <img decoding="async"
+                  src="assets/screen-settings.png"
+                  alt="Steppybara Settings and Notifications screen"
+                  class="screenshot-img"
+                  width="270" height="480"
+                  loading="lazy"
+                />
+                
+              </div>
+            </div>
+            <div class="screen-meta">
+              <h3>Settings &amp; Notifications</h3>
+              <p>Daily step goal slider, instant EN/AR switch, and gentle local reminders.</p>
+            </div>
+          </article>
+
+          <!-- Screen 5: Share Card -->
+          <article class="screen-slide" data-slide-index="4">
+            <div class="phone-mockup gallery-phone">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen screenshot-slot">
+                <img decoding="async"
+                  src="assets/screen-share.png"
+                  alt="Steppybara Share Card screen"
+                  class="screenshot-img"
+                  width="270" height="480"
+                  loading="lazy"
+                />
+                
+              </div>
+            </div>
+            <div class="screen-meta">
+              <h3>Share Card</h3>
+              <p>Export a crisp offline achievement card of your Capybara without leaking metadata.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots" role="group" aria-label="Choose app screen slide">
+          <button type="button" class="dot is-active" data-dot="0" aria-label="Screen 1"></button>
+          <button type="button" class="dot" data-dot="1" aria-label="Screen 2"></button>
+          <button type="button" class="dot" data-dot="2" aria-label="Screen 3"></button>
+          <button type="button" class="dot" data-dot="3" aria-label="Screen 4"></button>
+          <button type="button" class="dot" data-dot="4" aria-label="Screen 5"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Enterprise Bento Architecture & Key Features -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Engineering &amp; Trust</span>
+          <h2 class="section-title">Built For Joy, Engineered For Privacy</h2>
+          <p class="section-subtitle">Every architectural decision inside Steppybara protects your battery, step accuracy, and personal data.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-green" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                </svg>
+              </div>
+              <span class="bento-tag num-ltr">READ_STEPS</span>
+            </div>
+            <h3>Powered by Google Health Connect</h3>
+            <p>Reads your authoritative daily step counts directly from Android Health Connect (READ_STEPS) for rock-solid accuracy without draining battery.</p>
+            <div class="bento-proof-row num-ltr">
+              <span class="proof-pill proof-ok">Health Connect API</span>
+              <span class="proof-pill">Low Battery Overhead</span>
+              <span class="proof-pill">Wearable Compatible</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-brown" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                </svg>
+              </div>
+              <span class="bento-tag num-ltr">1 → 8</span>
+            </div>
+            <h3>8 Cute Capybara Evolution Stages</h3>
+            <p>Grow from Little Pebble to Legend of the Path as you walk. Lifetime evolution never regresses, celebrating every milestone you earn.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-slate" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <span class="bento-tag num-ltr">0 KB Cloud</span>
+            </div>
+            <h3>Offline &amp; Private</h3>
+            <p>Zero INTERNET permission in the app manifest, no accounts, no analytics, and no ads. Nothing ever leaves your Android phone.</p>
+          </article>
+
+          <article class="bento-card bento-wide reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-gold" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 8 6 6"/>
+                  <path d="m4 14 6-6 2-3"/>
+                  <path d="M2 5h12"/>
+                  <path d="M7 2h1"/>
+                  <path d="m22 22-5-10-5 10"/>
+                  <path d="M14 18h6"/>
+                </svg>
+              </div>
+              <span class="bento-tag num-ltr">LTR ↔ RTL • 0–9</span>
+            </div>
+            <h3>Full Bilingual Support (EN / AR)</h3>
+            <p>Native English (LTR) and Arabic (RTL) layouts with crisp Western 0–9 digits preserved everywhere for instant readability.</p>
+            <div class="bento-proof-row num-ltr">
+              <span class="proof-pill">System Fonts</span>
+              <span class="proof-pill">Arabic RTL</span>
+              <span class="proof-pill">Western 0–9 Numerals</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Evolution Simulator + All 8 Stages -->
+    <section class="section stages-section" id="stages">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Companion Progression</span>
+          <h2 class="section-title">Meet All 8 Capybara Evolution Stages</h2>
+          <p class="section-subtitle">Every genuine step moves your buddy forward—lifetime stages are permanent and never regress.</p>
+        </div>
+
+        <!-- Interactive Web App Step-to-Evolution Simulator -->
+        <div class="simulator-card reveal" aria-label="Interactive step evolution simulator">
+          <div class="simulator-visual">
+            <div class="simulator-well">
+              <img decoding="async"
+                id="sim-stage-img"
+                src="assets/orange_ba5d2a7b.webp"
+                alt="Interactive simulated Capybara stage"
+                width="190"
+                height="190"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="simulator-controls">
+            <div class="sim-header-row">
+              <div>
+                <span class="section-eyebrow">Interactive Simulator</span>
+                <h3 id="sim-stage-title">Stage 6 — Golden Meadow</h3>
+              </div>
+              <div class="sim-step-readout">
+                <strong class="num-ltr" id="sim-step-value">1,000,000</strong>
+                <span>steps</span>
+              </div>
+            </div>
+
+            <p class="sim-desc" id="sim-stage-desc">
+              One million lifetime steps, celebrated in golden calm.
+            </p>
+
+            <label class="sim-slider-label" for="step-simulator-slider">Drag to test lifetime step milestones (0 – 5,000,000):</label>
+            <input
+              type="range"
+              id="step-simulator-slider"
+              class="sim-slider"
+              min="0"
+              max="5000000"
+              step="5000"
+              value="1000000"
+            />
+
+            <div class="sim-dropdowns-bar">
+              <div class="sim-dropdown" data-dropdown>
+                <button type="button" class="sim-dropdown-btn" id="sim-stage-dropdown-btn" aria-expanded="false" aria-controls="sim-stage-dropdown-menu">
+                  <span id="sim-stage-dropdown-label">Jump to Stage: 6 — Golden Meadow</span>
+                  <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="sim-dropdown-menu" id="sim-stage-dropdown-menu" hidden>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="0"><span>1. Little Pebble</span><small class="num-ltr">0</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="25000"><span>2. Curious Walker</span><small class="num-ltr">25,000</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="100000"><span>3. Park Stroller</span><small class="num-ltr">100,000</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="250000"><span>4. Happy Trotter</span><small class="num-ltr">250,000</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="500000"><span>5. Trail Hiker</span><small class="num-ltr">500,000</small></button>
+                  <button type="button" class="sim-dropdown-item is-active" data-sim-steps="1000000"><span>6. Golden Meadow</span><small class="num-ltr">1,000,000</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="2000000"><span>7. Sunlit Champion</span><small class="num-ltr">2,000,000</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="5000000"><span>8. Legend of the Path</span><small class="num-ltr">5,000,000</small></button>
+                </div>
+              </div>
+
+              <div class="sim-dropdown" data-dropdown>
+                <button type="button" class="sim-dropdown-btn" id="sim-pose-dropdown-btn" aria-expanded="false" aria-controls="sim-pose-dropdown-menu">
+                  <span id="sim-pose-dropdown-label">Live Pose Preview</span>
+                  <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="sim-dropdown-menu" id="sim-pose-dropdown-menu" hidden>
+                  <button type="button" class="sim-dropdown-item" data-pose-img="assets/idle_big_ebc63c77.webp" data-pose-name="Daily Greeting" data-pose-desc="Friendly morning reaction driven on-device."><span>Daily Greeting</span><small>Pose</small></button>
+                  <button type="button" class="sim-dropdown-item" data-pose-img="assets/lying_leaf_7be9e130.webp" data-pose-name="Leaf Rest" data-pose-desc="Calm resting pose between walks."><span>Leaf Rest</span><small>Pose</small></button>
+                  <button type="button" class="sim-dropdown-item" data-pose-img="assets/run_b_ec52f459.webp" data-pose-name="Active Stride" data-pose-desc="Energetic stride animated from live accelerometer input."><span>Active Stride</span><small>Pose</small></button>
+                  <button type="button" class="sim-dropdown-item" data-pose-img="assets/shy_3822882e.webp" data-pose-name="Bashful Pause" data-pose-desc="Playful shy reaction when pausing."><span>Bashful Pause</span><small>Pose</small></button>
+                  <button type="button" class="sim-dropdown-item" data-pose-img="assets/portrait_7249d7e2.webp" data-pose-name="Profile Badge" data-pose-desc="Studio portrait badge for your companion."><span>Profile Badge</span><small>Pose</small></button>
+                </div>
+              </div>
+
+              <button type="button" class="sim-dropdown-btn" id="toggle-stages-btn" aria-expanded="false" aria-controls="stages-drawer-panel">
+                <span>Browse All 8 Stages</span>
+                <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stages-drawer-panel" id="stages-drawer-panel" hidden>
+          <div class="stages-grid">
+          <article class="stage-card reveal" data-stage-card="1">
+            <div class="stage-card-top">
+              <span class="stage-num num-ltr">Stage 1</span>
+              <span class="stage-steps num-ltr">0+ steps</span>
+            </div>
+            <div class="stage-media-well">
+              <img decoding="async" src="assets/sleep_a_3a38b74a.webp" alt="Stage 1 Little Pebble Capybara" class="stage-art" width="220" height="220" loading="lazy" />
+            </div>
+            <h3>Little Pebble</h3>
+            <p>The beginning of your walking journey together.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="2">
+            <div class="stage-card-top">
+              <span class="stage-num num-ltr">Stage 2</span>
+              <span class="stage-steps num-ltr">25,000+ lifetime steps</span>
+            </div>
+            <div class="stage-media-well">
+              <img decoding="async" src="assets/sleep_b_e0ef7a92.webp" alt="Stage 2 Curious Walker Capybara" class="stage-art" width="220" height="220" loading="lazy" />
+            </div>
+            <h3>Curious Walker</h3>
+            <p>Curiosity grows with your first 25,000 lifetime steps.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="3">
+            <div class="stage-card-top">
+              <span class="stage-num num-ltr">Stage 3</span>
+              <span class="stage-steps num-ltr">100,000+ lifetime steps</span>
+            </div>
+            <div class="stage-media-well">
+              <img decoding="async" src="assets/chill_side_e6fe0e9e.webp" alt="Stage 3 Park Stroller Capybara" class="stage-art" width="220" height="220" loading="lazy" />
+            </div>
+            <h3>Park Stroller</h3>
+            <p>A relaxed companion for parks and everyday paths.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="4">
+            <div class="stage-card-top">
+              <span class="stage-num num-ltr">Stage 4</span>
+              <span class="stage-steps num-ltr">250,000+ lifetime steps</span>
+            </div>
+            <div class="stage-media-well">
+              <img decoding="async" src="assets/idle_stand_fde3e00b.webp" alt="Stage 4 Happy Trotter Capybara" class="stage-art" width="220" height="220" loading="lazy" />
+            </div>
+            <h3>Happy Trotter</h3>
+            <p>Cheerful momentum built from a quarter-million steps.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="5">
+            <div class="stage-card-top">
+              <span class="stage-num num-ltr">Stage 5</span>
+              <span class="stage-steps num-ltr">500,000+ lifetime steps</span>
+            </div>
+            <div class="stage-media-well">
+              <img decoding="async" src="assets/walk_9ef9ecc5.webp" alt="Stage 5 Trail Hiker Capybara" class="stage-art" width="220" height="220" loading="lazy" />
+            </div>
+            <h3>Trail Hiker</h3>
+            <p>Half a million lifetime steps into the journey.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="6">
+            <div class="stage-card-top">
+              <span class="stage-num num-ltr">Stage 6</span>
+              <span class="stage-steps num-ltr">1,000,000+ lifetime steps</span>
+            </div>
+            <div class="stage-media-well">
+              <img decoding="async" src="assets/orange_ba5d2a7b.webp" alt="Stage 6 Golden Meadow Capybara" class="stage-art" width="220" height="220" loading="lazy" />
+            </div>
+            <h3>Golden Meadow</h3>
+            <p>One million lifetime steps, celebrated in golden calm.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="7">
+            <div class="stage-card-top">
+              <span class="stage-num num-ltr">Stage 7</span>
+              <span class="stage-steps num-ltr">2,000,000+ lifetime steps</span>
+            </div>
+            <div class="stage-media-well">
+              <img decoding="async" src="assets/run_a_9320a3e0.webp" alt="Stage 7 Sunlit Champion Capybara" class="stage-art" width="220" height="220" loading="lazy" />
+            </div>
+            <h3>Sunlit Champion</h3>
+            <p>Two million lifetime steps of shared momentum.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="8">
+            <div class="stage-card-top">
+              <span class="stage-num num-ltr">Stage 8</span>
+              <span class="stage-steps num-ltr">5,000,000+ lifetime steps</span>
+            </div>
+            <div class="stage-media-well">
+              <img decoding="async" src="assets/flex_0ea2edb8.webp" alt="Stage 8 Legend of the Path Capybara" class="stage-art" width="220" height="220" loading="lazy" />
+            </div>
+            <h3>Legend of the Path</h3>
+            <p>Five million lifetime steps—the legend of the path.</p>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Google Play Data Safety & Permissions Matrix -->
+    <section class="section safety-section" id="data-safety">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Google Play Data Safety</span>
+          <h2 class="section-title">Transparent Permissions &amp; Zero Data Collection</h2>
+          <p class="section-subtitle">Designed to exceed Google Play Data Safety and Health Connect review requirements out of the box.</p>
+        </div>
+
+        <div class="safety-matrix reveal">
+          <div class="safety-row">
+            <div class="safety-label">Personal Data Collected</div>
+            <div class="safety-value safety-good">None (0 items collected)</div>
+          </div>
+          <div class="safety-row">
+            <div class="safety-label">Third-Party Data Sharing</div>
+            <div class="safety-value safety-good">None (0 third-party SDKs)</div>
+          </div>
+          <div class="safety-row">
+            <div class="safety-label">Google Health Connect Scope</div>
+            <div class="safety-value num-ltr">READ_STEPS (Read-only, processed locally)</div>
+          </div>
+          <div class="safety-row">
+            <div class="safety-label">Android Network Permission</div>
+            <div class="safety-value num-ltr">INTERNET permission omitted from manifest</div>
+          </div>
+          <div class="safety-row">
+            <div class="safety-label">Motion / Accelerometer</div>
+            <div class="safety-value">Processed in RAM only for walking poses; never saved</div>
+          </div>
+          <div class="safety-row">
+            <div class="safety-label">Dedicated Privacy URL</div>
+            <div class="safety-value">
+              <a href="privacy.html" class="safety-link num-ltr">privacy.html</a>
+              <span aria-hidden="true"> • </span>
+              <button type="button" class="safety-link-btn" data-open-privacy="true">Open Quick View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Frequently Asked Questions (Matches FAQPage JSON-LD) -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Answers &amp; Help</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Everything walkers and Google Play reviewers need to know about Steppybara.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>How does Steppybara count my daily steps?</summary>
+            <p>Steppybara reads your authoritative daily step count directly from Google Health Connect using the read-only READ_STEPS permission, keeping battery drain minimal while reading locally with Android and compatible wearables.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is Steppybara truly offline and account-free?</summary>
+            <p>Yes. The Android app omits android.permission.INTERNET completely from its manifest, requires no sign-up or login, contains zero ads or analytics SDKs, and never sends data off your phone.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can my Capybara evolution stage regress?</summary>
+            <p>No. Evolution is based on lifetime steps and is permanent—once you unlock a stage, Mochi never regresses. Daily goals and poses are separate.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does Steppybara support Arabic RTL and Western numerals?</summary>
+            <p>Yes. The app and this website offer separate English (LTR) and Arabic (RTL) pages while preserving clear Western 0–9 numerals across step counts and stage thresholds.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Policy Highlight Banner -->
+    <section class="section privacy-banner-section">
+      <div class="container">
+        <div class="privacy-callout reveal">
+          <div class="privacy-callout-copy">
+            <span class="section-eyebrow">Google Play Store Compliance</span>
+            <h2>Your Steps Belong Only To You.</h2>
+            <p>Steppybara omits the Android INTERNET permission completely, uses Health Connect READ_STEPS strictly locally, and never stores or transmits accelerometer telemetry.</p>
+          </div>
+          <div class="privacy-callout-actions">
+            <a href="privacy.html" class="btn btn-primary">Read Full Privacy Policy</a>
+            <div class="policy-dropdown" data-dropdown>
+              <button type="button" class="btn btn-glass" aria-expanded="false" aria-controls="policy-docs-menu">
+                <span>Compliance Docs</span>
+                <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="policy-dropdown-menu" id="policy-docs-menu" hidden>
+                <a href="privacy.html"><strong>Privacy Policy</strong><span>Google Play legal disclosure</span></a>
+                <a href="data-safety.html"><strong>Data Safety Audit</strong><span>Zero data collected or shared</span></a>
+                <a href="health-connect-disclosure.html"><strong>Health Connect Limited Use</strong><span>Scope of READ_STEPS access</span></a>
+                <a href="data-deletion.html"><strong>Data Deletion Guide</strong><span>Clear local data &amp; permissions</span></a>
+                <a href="terms.html"><strong>Terms of Service</strong><span>License &amp; user terms</span></a>
+                <a href="disclaimer.html"><strong>Health &amp; Accessibility</strong><span>Wellness &amp; WCAG standards</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest from the Blog -->
+    <section class="section blog-section" id="blog-preview" aria-labelledby="blog-preview-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Steppybara Journal</span>
+          <h2 id="blog-preview-heading">Guides on Offline Privacy, Health Connect &amp; Walking Habits</h2>
+          <p>Practical deep dives on zero-internet Android pedometers, battery efficiency, Arabic RTL design, and daily step consistency.</p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-card-media">
+              <img decoding="async" src="assets/orange_ba5d2a7b.webp" alt="Offline Android step counter privacy" width="220" height="160" loading="lazy" />
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta-row">
+                <span class="blog-tag">Privacy &amp; Security</span>
+                <time datetime="2026-12-20" class="num-ltr">2026-12-20</time>
+              </div>
+              <h3><a href="blog/offline-step-counter-android-privacy.html">Why Choose an Offline Step Counter for Android With No Internet Permission</a></h3>
+              <p>How omitting <code>android.permission.INTERNET</code> turns privacy from a promise into a technical protection.</p>
+              <a href="blog/offline-step-counter-android-privacy.html" class="blog-read-more">Read guide →</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-media">
+              <img decoding="async" src="assets/walk_9ef9ecc5.webp" alt="Google Health Connect READ_STEPS guide" width="220" height="160" loading="lazy" />
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta-row">
+                <span class="blog-tag">Health Connect</span>
+                <time datetime="2026-12-16" class="num-ltr">2026-12-16</time>
+              </div>
+              <h3><a href="blog/google-health-connect-read-steps-guide.html">How Google Health Connect READ_STEPS Works: Privacy &amp; Setup Guide</a></h3>
+              <p>Set up read-only step reading from your phone or smartwatch and understand Limited Use rules.</p>
+              <a href="blog/google-health-connect-read-steps-guide.html" class="blog-read-more">Read guide →</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-media">
+              <img decoding="async" src="assets/flex_0ea2edb8.webp" alt="Gamified walking habits with a walking companion" width="220" height="160" loading="lazy" />
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-meta-row">
+                <span class="blog-tag">Walking Habits</span>
+                <time datetime="2026-12-12" class="num-ltr">2026-12-12</time>
+              </div>
+              <h3><a href="blog/gamified-walking-habits-virtual-pet.html">Building a Daily Walking Habit With a Companion That Never Regresses</a></h3>
+              <p>Why 8 joyful Capybara milestones work without stage resets for long-term walking habits.</p>
+              <a href="blog/gamified-walking-habits-virtual-pet.html" class="blog-read-more">Read guide →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="center-actions">
+          <a href="blog/index.html" class="btn btn-secondary">Visit Full Blog (5 Guides)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Executive Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid footer-grid-4">
+      <div class="footer-brand-col">
+        <div class="brand">
+          <div class="brand-avatar-wrap">
+            <img decoding="async" src="assets/portrait_7249d7e2.webp" alt="Steppybara mascot portrait" class="brand-icon" width="40" height="40" loading="lazy" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Steppybara</span>
+            <span class="brand-tag">Offline walking companion</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Walk daily, evolve your Capybara, and keep your health data on your device.</p>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-col-title">Quick Links</h3>
+        <ul>
+          <li><a href="#features">Architecture</a></li>
+          <li><a href="#screens">Screens</a></li>
+          <li><a href="#demo">Demo</a></li>
+          <li><a href="#stages">8 Stages</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="rss.xml">RSS Feed</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-col-title">Compliance &amp; Policies</h3>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="data-safety.html">Data Safety</a></li>
+          <li><a href="data-deletion.html">Data Deletion</a></li>
+          <li><a href="health-connect-disclosure.html">Health Connect Disclosure</a></li>
+          <li><a href="disclaimer.html">Health &amp; Accessibility</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-support-col">
+        <h3 class="footer-col-title">Support &amp; Contact</h3>
+        <p>Questions about Steppybara or Health Connect permissions?</p>
+        <div class="support-email-row">
+          <span class="support-email support-pending" data-support-email-text>Support email will be published here before launch.</span>
+          <button type="button" class="copy-email-btn" data-copy-email="" hidden disabled>Copy</button>
+        </div>
+        <div class="footer-social-links" data-social-links aria-label="Steppybara social profiles">
+          <a href="https://youtube.com/@steppybara?si=7d97b-xMPjTtLM-K" data-social="youtube" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://www.tiktok.com/@steppybar3" data-social="tiktok" target="_blank" rel="noopener noreferrer">TikTok</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="num-ltr">© 2026 Steppybara. All rights reserved.</p>
+      <p class="footer-note">App works offline • No accounts • No ads</p>
+    </div>
+  </footer>
+
+  <!-- Privacy Policy Modal (#privacy) -->
+  <div
+    class="modal-backdrop"
+    id="privacy-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="privacy-modal-title"
+    hidden
+  >
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">Privacy first</span>
+          <h2 id="privacy-modal-title">Steppybara Privacy Policy</h2>
+          <p class="modal-updated num-ltr">Effective Date: 2026-12-30 • Last Updated: 2026-12-30</p>
+        </div>
+        <button type="button" id="close-privacy-btn" class="modal-close-btn" aria-label="Close privacy policy">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/>
+            <path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="privacy-summary-box">The Steppybara app works offline: no accounts, no ads, and no health-data upload. This website is static pages served by a hosting provider that may log ordinary visit requests (see the full Privacy Policy).</div>
+
+        <section class="policy-block">
+          <h3>1. Google Health Connect (READ_STEPS)</h3>
+          <p>Steppybara requests the Health Connect READ_STEPS permission solely to read and display your daily step counts locally on your device, calculate your daily goal progress, and unlock Capybara evolution stages. Your step records are never uploaded, backed up to external servers, or shared with third parties.</p>
+        </section>
+
+        <section class="policy-block">
+          <h3>2. Zero Internet Permission &amp; No Cloud Storage</h3>
+          <p>The Steppybara Android application omits the android.permission.INTERNET permission entirely. Because the app has no network access, no personal data, usage metrics, crash logs, or identifiers can ever leave your device.</p>
+        </section>
+
+        <section class="policy-block">
+          <h3>3. On-Device Accelerometer Usage</h3>
+          <p>When the app is open, live accelerometer sensor readings are processed strictly in memory on your device to drive the Capybara's visual walking poses and animations. Accelerometer readings are never persisted to storage or transmitted.</p>
+        </section>
+
+        <section class="policy-block">
+          <h3>4. Local Storage &amp; User Control</h3>
+          <p>Daily step goals, language preference (English / Arabic), and unlocked Capybara stage milestones are stored strictly inside your device's private app storage. Uninstalling Steppybara removes all local app preferences immediately, and Health Connect permissions can be revoked anytime in Android Settings.</p>
+        </section>
+
+        <section class="policy-block">
+          <h3>5. This Website</h3>
+          <p>This website is static pages with no accounts, analytics, or cookies; it uses no browser local storage and no third-party fonts. The hosting provider may log ordinary visit requests. See the full Privacy Policy for details.</p>
+        </section>
+        <section class="policy-block">
+          <h3>6. Contact &amp; Support</h3>
+          <p>For questions about this Privacy Policy or Google Play Data Safety declarations, see the contact section of the full Privacy Policy:</p>
+          <div class="support-email-row">
+            <span class="support-email support-pending" data-support-email-text>Support email will be published here before launch.</span>
+            <button type="button" class="copy-email-btn" data-copy-email="" hidden disabled>Copy</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="modal-footer">
+        <a href="privacy.html" class="btn btn-secondary">Open Standalone Page</a>
+        <button type="button" class="btn btn-primary" id="privacy-done-btn">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="site-config.js" defer></script>
+  <script src="site.js" defer></script>
+</body>
+</html>

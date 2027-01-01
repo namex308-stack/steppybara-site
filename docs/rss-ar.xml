@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>مدونة ستيبيبارا — الخصوصية دون إنترنت، Health Connect وعادات المشي</title>
+    <link>https://steppybara.site/ar/blog/</link>
+    <description>أدلة عملية حول تتبع الخطوات دون إنترنت، وخدمة Google Health Connect، وعادات المشي اليومية.</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <atom:link href="https://steppybara.site/rss-ar.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>لماذا تختار عدّاد خطوات لأندرويد دون إنترنت ودون إذن الشبكة</title>
+      <link>https://steppybara.site/ar/blog/offline-step-counter-android-privacy.html</link>
+      <guid isPermaLink="true">https://steppybara.site/ar/blog/offline-step-counter-android-privacy.html</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <description>كيف يحمي الاستغناء عن إذن android.permission.INTERNET بيانات خطواتك اليومية بالتصميم التقني.</description>
+    </item>
+    <item>
+      <title>كيف يعمل إذن READ_STEPS في Google Health Connect: دليل الخصوصية والإعداد</title>
+      <link>https://steppybara.site/ar/blog/google-health-connect-read-steps-guide.html</link>
+      <guid isPermaLink="true">https://steppybara.site/ar/blog/google-health-connect-read-steps-guide.html</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <description>خطوات تفعيل قراءة الخطوات فقط وفهم قواعد الاستخدام المحدود في Health Connect.</description>
+    </item>
+    <item>
+      <title>بناء عادة مشي يومية مع رفيق لا يتراجع أبداً</title>
+      <link>https://steppybara.site/ar/blog/gamified-walking-habits-virtual-pet.html</link>
+      <guid isPermaLink="true">https://steppybara.site/ar/blog/gamified-walking-habits-virtual-pet.html</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <description>لماذا تنجح المراحل الثماني الدائمة دون تصفير التقدم أو ضغط السلاسل.</description>
+    </item>
+    <item>
+      <title>تصميم تطبيق لياقة ثنائي اللغة بالعربية RTL والإنجليزية مع أرقام غربية واضحة</title>
+      <link>https://steppybara.site/ar/blog/arabic-rtl-fitness-app-design.html</link>
+      <guid isPermaLink="true">https://steppybara.site/ar/blog/arabic-rtl-fitness-app-design.html</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+      <description>تخطيطات منطقية أصلية من اليمين إلى اليسار مع الحفاظ على وضوح الأرقام 0–9.</description>
+    </item>
+    <item>
+      <title>كيف تحافظ تطبيقات عدّ الخطوات دون إنترنت على بطارية أندرويد</title>
+      <link>https://steppybara.site/ar/blog/battery-friendly-pedometer-android.html</link>
+      <guid isPermaLink="true">https://steppybara.site/ar/blog/battery-friendly-pedometer-android.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <description>لماذا يطيل تجنب تتبع GPS المستمر وحزم الإعلانات عمر البطارية طوال اليوم.</description>
+    </item>
+  </channel>
+</rss>

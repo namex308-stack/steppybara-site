@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; worker-src 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>ستيبيبارا — رفيق مشي ينمو مع خطواتك</title>
+  <link rel="canonical" href="https://steppybara.site/ar/" />
+  <link rel="alternate" hreflang="en" href="https://steppybara.site/" />
+  <link rel="alternate" hreflang="ar" href="https://steppybara.site/ar/" />
+  <link rel="alternate" hreflang="x-default" href="https://steppybara.site/" />
+  <meta name="description" content="رفيق مشي عاطفي لأندرويد: خطواتك الحقيقية المقروءة محلياً عبر Google Health Connect تطوّر موتشي عبر 8 مراحل دائمة لا تتراجع أبداً. بدون حسابات وبدون إعلانات. قريباً على Google Play." />
+  <meta name="author" content="Steppybara" />
+  <meta name="application-name" content="Steppybara" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#1F6E43" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Steppybara" />
+  <meta property="og:url" content="https://steppybara.site/ar/" />
+  <meta property="og:title" content="ستيبيبارا — رفيق مشي ينمو مع خطواتك" />
+  <meta property="og:description" content="رفيق مشي لأندرويد يعمل دون إنترنت: قراءة محلية للخطوات عبر Health Connect و8 مراحل تطور دائمة لا تتراجع. بدون حسابات وبدون إعلانات." />
+  <meta property="og:image" content="https://steppybara.site/assets/portrait_7249d7e2.webp" />
+  <meta property="og:image:alt" content="شخصية الكابيبارا موتشي في تطبيق ستيبيبارا" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ستيبيبارا — رفيق مشي ينمو مع خطواتك" />
+  <meta name="twitter:description" content="رفيق مشي لأندرويد يعمل دون إنترنت: قراءة محلية للخطوات عبر Health Connect و8 مراحل تطور دائمة لا تتراجع." />
+  <meta name="twitter:image" content="https://steppybara.site/assets/portrait_7249d7e2.webp" />
+
+  <link rel="stylesheet" href="../styles.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Steppybara",
+      "url": "https://steppybara.site/ar/",
+      "inLanguage": "ar"
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Steppybara",
+      "operatingSystem": "Android",
+      "applicationCategory": "HealthApplication",
+      "inLanguage": ["en", "ar"],
+      "description": "رفيق مشي لأندرويد يعمل دون إنترنت ويقرأ الخطوات محلياً عبر Health Connect لتطوير موتشي عبر 8 مراحل دائمة لا تتراجع.",
+      "featureList": [
+        "قراءة محلية لإذن Google Health Connect READ_STEPS",
+        "8 مراحل دائمة: 0، 25,000، 100,000، 250,000، 500,000، 1,000,000، 2,000,000، 5,000,000 خطوة",
+        "بدون حسابات، بدون إعلانات، وبدون رفع بيانات صحية",
+        "واجهة إنجليزية LTR وعربية RTL مع أرقام 0–9 واضحة"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "كيف يحسب ستيبيبارا خطواتي اليومية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يقرأ ستيبيبارا عدد خطواتك اليومية مباشرة من Google Health Connect باستخدام إذن القراءة فقط READ_STEPS، مما يحافظ على البطارية عبر القراءة المحلية من هاتفك أو ساعتك المتوافقة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعمل ستيبيبارا فعلاً دون إنترنت ودون حساب؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. يستغني تطبيق أندرويد تماماً عن إذن android.permission.INTERNET في ملف التعريف، ولا يتطلب تسجيل دخول، ولا يحتوي على إعلانات أو حزم تتبع، ولا يرسل أي بيانات خارج هاتفك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن أن تتراجع مرحلة تطور الكابيبارا؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. يعتمد التطور على مجموع خطواتك الإجمالي وهو دائم — بمجرد فتح مرحلة جديدة لا يتراجع موتشي أبداً. الأهداف اليومية والحركات الحية منفصلة تماماً."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يدعم ستيبيبارا اللغة العربية RTL والأرقام الغربية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. يوفر التطبيق وهذا الموقع صفحات منفصلة بالعربية (RTL) والإنجليزية (LTR) مع الحفاظ على وضوح الأرقام الغربية 0–9 في عدادات الخطوات والمراحل."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="مدونة ستيبيبارا RSS" href="../rss-ar.xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">انتقل إلى المحتوى الرئيسي</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="الرئيسية — ستيبيبارا">
+        <div class="brand-avatar-wrap">
+          <img decoding="async" src="../assets/portrait_7249d7e2.webp" alt="شعار الكابيبارا ستيبيبارا" class="brand-icon" width="40" height="40" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">ستيبيبارا</span>
+          <span class="brand-tag">رفيق الخطوات دون إنترنت</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-controls="nav-explore-menu">
+            <span>استكشف</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" id="nav-explore-menu" hidden>
+            <a href="#demo"><strong>عرض التطبيق</strong><span>شاهد موتشي وحركات المشي</span></a>
+            <a href="#screens"><strong>الشاشات</strong><span>5 واجهات هادئة دون إنترنت</span></a>
+            <a href="#features"><strong>البنية</strong><span>كفاءة البطارية والخصوصية</span></a>
+            <a href="#stages"><strong>8 مراحل تطور</strong><span>المحاكي التفاعلي للخطوات</span></a>
+            <a href="#faq"><strong>الأسئلة الشائعة</strong><span>إجابات سريعة للمستخدمين</span></a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-controls="nav-trust-menu">
+            <span>الخصوصية والثقة</span>
+            <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" id="nav-trust-menu" hidden>
+            <a href="#data-safety"><strong>أمان البيانات</strong><span>صفر بيانات مجمعة أو مشاركة</span></a>
+            <a href="privacy.html" data-open-privacy="true"><strong>ملخص الخصوصية</strong><span>عرض سريع للسياسة</span></a>
+            <a href="health-connect-disclosure.html"><strong>Health Connect</strong><span>الاستخدام المحدود لـ READ_STEPS</span></a>
+            <a href="data-deletion.html"><strong>حذف البيانات</strong><span>التحكم المحلي وإلغاء الأذونات</span></a>
+            <a href="terms.html"><strong>شروط الاستخدام</strong><span>الترخيص والتوافر</span></a>
+          </div>
+        </div>
+
+        <a href="blog/index.html">المدونة</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="lang-toggle" href="../index.html" hreflang="en" lang="en" aria-label="Switch language to English">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <span>English</span>
+        </a>
+
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="فتح قائمة التنقل">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-links">
+        <details class="mobile-drawer-group" open>
+          <summary>استكشف</summary>
+          <div class="mobile-drawer-sublinks">
+            <a href="#demo">العرض</a>
+            <a href="#screens">الشاشات</a>
+            <a href="#features">البنية</a>
+            <a href="#stages">8 مراحل</a>
+            <a href="#faq">الأسئلة</a>
+          </div>
+        </details>
+        <details class="mobile-drawer-group">
+          <summary>الخصوصية والثقة</summary>
+          <div class="mobile-drawer-sublinks">
+            <a href="#data-safety">أمان البيانات</a>
+            <a href="privacy.html" data-open-privacy="true">سياسة الخصوصية</a>
+            <a href="health-connect-disclosure.html">إفصاح Health Connect</a>
+            <a href="data-deletion.html">حذف البيانات</a>
+            <a href="terms.html">شروط الاستخدام</a>
+          </div>
+        </details>
+        <a href="blog/index.html">المدونة</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="hero-section">
+      <div class="hero-ambient-grid" aria-hidden="true"></div>
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="hero-pill">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span>دون إنترنت • Google Health Connect • بدون حسابات</span>
+          </div>
+
+          <h1 class="hero-title">امشِ يومياً، وشاهد موتشي يكبر معك بخصوصية تامة.</h1>
+
+          <p class="hero-subtitle">رفيق مشي عاطفي: خطواتك الحقيقية، المقروءة محلياً عبر Google Health Connect، تطوّر موتشي بشكل دائم عبر 8 مراحل لا تتراجع أبداً — بدون حسابات، بدون إعلانات، وتبقى بياناتك الصحية على جهازك فقط.</p>
+
+          <div class="hero-cta-group">
+            <a class="btn btn-primary play-badge-btn" data-play-cta role="button" tabindex="0" aria-disabled="true">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.61-1.335zm11.24 11.243l2.803 2.802-9.95 5.654 7.147-8.456zm3.924-1.693l2.323 1.32c.836.475.836 1.677 0 2.152l-2.323 1.32-3.09-3.09 3.09-1.702zM7.703 2.487l9.95 5.654-2.803 2.802-7.147-8.456z"/>
+              </svg>
+              <span class="play-badge-copy">
+                <small>Android • Health Connect</small>
+                <strong>قريباً على Google Play</strong>
+              </span>
+            </a>
+
+            <a href="#demo" class="btn btn-secondary">
+              <span class="btn-play-circle" aria-hidden="true">
+                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 4 20 12 6 20 6 4"/>
+                </svg>
+              </span>
+              <span>شاهد عرض التطبيق</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics-bar">
+            <div class="metric-item">
+              <strong class="num-ltr" data-count-up="0">0</strong>
+              <span>حسابات مطلوبة</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong class="num-ltr" data-count-up="8">8</strong>
+              <span>مراحل تطور</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong class="num-ltr" data-count-up="100" data-count-suffix="%">100%</strong>
+              <span>خصوصية على الجهاز</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-device-stage">
+            <div class="floating-badge floating-badge-top" aria-hidden="true">
+              <span class="status-pulse"></span>
+              <span>Health Connect، قراءة محلية</span>
+            </div>
+
+            <div class="phone-mockup hero-phone" aria-label="معاينة الشاشة الرئيسية لتطبيق ستيبيبارا">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <div class="app-status-bar">
+                  <span class="num-ltr">09:41</span>
+                  <span class="offline-pill">
+                    <svg class="ui-icon ui-icon-xxs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2"/>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                    <span>آمن دون إنترنت</span>
+                  </span>
+                </div>
+
+                <div class="app-header-row">
+                  <div>
+                    <span class="app-mini-label">الإجمالي</span>
+                    <h2 class="app-mini-title">موتشي</h2>
+                  </div>
+                  <span class="stage-pill num-ltr" id="hero-stage-badge">المرحلة 6 / 8</span>
+                </div>
+
+                <div class="hero-capy-card">
+                  <div class="capy-studio-well">
+                    <img decoding="async" id="hero-stage-img" src="../assets/orange_ba5d2a7b.webp" alt="موتشي الكابيبارا في مرحلة المرج الذهبي" class="hero-capy-art" width="244" height="244" fetchpriority="high" />
+                  </div>
+                  <span class="walking-pose-chip" id="hero-pose-label">المرج الذهبي</span>
+                </div>
+
+                <div class="step-progress-card">
+                  <div class="step-numbers-row">
+                    <div class="step-ring-meta">
+                      <svg class="ring-svg" viewBox="0 0 44 44" aria-hidden="true">
+                        <circle class="ring-bg" cx="22" cy="22" r="18"></circle>
+                        <circle class="ring-fg" id="hero-ring-fg" cx="22" cy="22" r="18" stroke-dasharray="113.1" stroke-dashoffset="90.5"></circle>
+                      </svg>
+                      <div>
+                        <span class="step-count num-ltr" id="hero-step-count">1,000,000</span>
+                        <span class="step-goal num-ltr">/ 5,000,000 خطوة إجمالية</span>
+                      </div>
+                    </div>
+                    <span class="pct-badge num-ltr" id="hero-pct-badge">20%</span>
+                  </div>
+
+                  <div class="progress-track" aria-hidden="true">
+                    <div class="progress-fill progress-fill-20" id="hero-progress-fill"></div>
+                  </div>
+
+                  <div class="app-dropdown" data-dropdown>
+                    <button type="button" class="app-dropdown-btn" id="hero-stage-dropdown-btn" aria-expanded="false" aria-controls="hero-stage-dropdown-menu">
+                      <span id="hero-stage-dropdown-label">معاينة المرحلة 6: المرج الذهبي</span>
+                      <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                    <div class="app-dropdown-menu" id="hero-stage-dropdown-menu" hidden>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="0" data-preview-stage="1" data-preview-img="../assets/sleep_a_3a38b74a.webp"><span>المرحلة 1 — الحصاة الصغيرة</span><small class="num-ltr">0</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="25000" data-preview-stage="2" data-preview-img="../assets/sleep_b_e0ef7a92.webp"><span>المرحلة 2 — الماشي الفضولي</span><small class="num-ltr">25k</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="100000" data-preview-stage="3" data-preview-img="../assets/chill_side_e6fe0e9e.webp"><span>المرحلة 3 — متنزّه الحدائق</span><small class="num-ltr">100k</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="250000" data-preview-stage="4" data-preview-img="../assets/idle_stand_fde3e00b.webp"><span>المرحلة 4 — العدّاء السعيد</span><small class="num-ltr">250k</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="500000" data-preview-stage="5" data-preview-img="../assets/walk_9ef9ecc5.webp"><span>المرحلة 5 — مستكشف الدروب</span><small class="num-ltr">500k</small></button>
+                      <button type="button" class="app-dropdown-item is-active" data-preview-steps="1000000" data-preview-stage="6" data-preview-img="../assets/orange_ba5d2a7b.webp"><span>المرحلة 6 — المرج الذهبي</span><small class="num-ltr">1M</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="2000000" data-preview-stage="7" data-preview-img="../assets/run_a_9320a3e0.webp"><span>المرحلة 7 — بطل الشمس</span><small class="num-ltr">2M</small></button>
+                      <button type="button" class="app-dropdown-item" data-preview-steps="5000000" data-preview-stage="8" data-preview-img="../assets/flex_0ea2edb8.webp"><span>المرحلة 8 — أسطورة الدرب</span><small class="num-ltr">5M</small></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge-bottom" aria-hidden="true">
+              <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <span class="num-ltr">0 KB مرسلة للسحابة</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Demo Section -->
+    <section class="section demo-section" id="demo">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">جولة داخل التطبيق</span>
+          <h2 class="section-title">شاهد ستيبيبارا أثناء الحركة</h2>
+          <p class="section-subtitle">معاينة لحركات المشي الفورية، وقراءة خطوات Health Connect، وتطورات الكابيبارا المبهجة.</p>
+        </div>
+
+        <div class="demo-grid reveal">
+          <div class="demo-player-card">
+            <div class="demo-frame" id="demo-mp4-pane">
+              <video id="demo-video-el" class="demo-video" controls playsinline preload="none" width="1280" height="720" poster="../assets/demo-poster.png">
+                <source src="../assets/demo.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <details class="demo-summary">
+              <summary>ملخص الفيديو</summary>
+              <p>يستعرض الفيديو موتشي رفيق المشي، ومراحل النمو الثماني الدائمة، والشاشات الرئيسية للتطبيق. التطبيق لم يُنشر بعد؛ والفيديو توضيحي.</p>
+              <p><a href="https://youtube.com/@steppybara?si=7d97b-xMPjTtLM-K" data-social="youtube" target="_blank" rel="noopener noreferrer" class="safety-link">شاهد على YouTube ←</a></p>
+            </details>
+          </div>
+
+          <div class="demo-captions">
+            <article class="caption-card">
+              <div class="caption-num num-ltr">01</div>
+              <div>
+                <h3>وضعيات مشي حية وفورية</h3>
+                <p>ينتقل الكابيبارا بسلاسة بين الاستراحة والتنزه والمشي النشط اعتماداً على مستشعر الحركة في الجهاز فقط.</p>
+              </div>
+            </article>
+
+            <article class="caption-card">
+              <div class="caption-num num-ltr">02</div>
+              <div>
+                <h3>هدف يومي موثوق للخطوات</h3>
+                <p>يقرأ إجمالي الخطوات بدقة من Google Health Connect لتُحتسب كل خطوة من هاتفك أو ساعتك نحو هدفك اليومي.</p>
+              </div>
+            </article>
+
+            <article class="caption-card">
+              <div class="caption-num num-ltr">03</div>
+              <div>
+                <h3>مراحل تطور دائمة لا تتراجع</h3>
+                <p>احتفل بفتح كل شكل من الأشكال الثماني مع نمو خطواتك الإجمالية — التطور دائم ولا يتراجع أبداً.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Screens Gallery -->
+    <section class="section screens-section" id="screens">
+      <div class="container">
+        <div class="screens-header reveal">
+          <div>
+            <span class="section-eyebrow">جولة الواجهة</span>
+            <h2 class="section-title">كل شاشة مصممة للتركيز والهدوء</h2>
+            <p class="section-subtitle">تصفح الشاشات الخمس الأساسية — من لوحة اليوم ومراحل النمو الثماني إلى الإحصاءات وبطاقات المشاركة المحلية.</p>
+          </div>
+
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" id="carousel-prev" aria-label="الشاشة السابقة">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6"/>
+              </svg>
+            </button>
+            <button type="button" class="carousel-btn" id="carousel-next" aria-label="الشاشة التالية">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="screens-track" id="screens-track" tabindex="0" aria-label="معرض شاشات التطبيق">
+          <article class="screen-slide" data-slide-index="0">
+            <div class="phone-mockup gallery-phone">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen screenshot-slot">
+                <img decoding="async" src="../assets/screen-home.png" alt="شاشة لوحة اليوم في ستيبيبارا" class="screenshot-img" width="270" height="480" loading="lazy" />
+              </div>
+            </div>
+            <div class="screen-meta">
+              <h3>لوحة اليوم</h3>
+              <p>حلقة الخطوات من Health Connect، وتقدم الهدف اليومي، وحركة الكابيبارا الحية.</p>
+            </div>
+          </article>
+
+          <article class="screen-slide" data-slide-index="1">
+            <div class="phone-mockup gallery-phone">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen screenshot-slot">
+                <img decoding="async" src="../assets/screen-evolution.png" alt="شاشة مراحل التطور الثماني" class="screenshot-img" width="270" height="480" loading="lazy" />
+              </div>
+            </div>
+            <div class="screen-meta">
+              <h3>8 مراحل تطور</h3>
+              <p>معرض مراحل الكابيبارا الدائمة من <span class="num-ltr">0</span> إلى <span class="num-ltr">5,000,000</span> خطوة إجمالية.</p>
+            </div>
+          </article>
+
+          <article class="screen-slide" data-slide-index="2">
+            <div class="phone-mockup gallery-phone">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen screenshot-slot">
+                <img decoding="async" src="../assets/screen-stats.png" alt="شاشة الإحصاءات والسجل" class="screenshot-img" width="270" height="480" loading="lazy" />
+              </div>
+            </div>
+            <div class="screen-meta">
+              <h3>الإحصاءات والسجل</h3>
+              <p>رسوم محلية لآخر <span class="num-ltr">7</span> و<span class="num-ltr">30</span> يوماً وأفضل الأيام، دون أي تأثير على مرحلتك الدائمة.</p>
+            </div>
+          </article>
+
+          <article class="screen-slide" data-slide-index="3">
+            <div class="phone-mockup gallery-phone">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen screenshot-slot">
+                <img decoding="async" src="../assets/screen-settings.png" alt="شاشة الإعدادات والتنبيهات" class="screenshot-img" width="270" height="480" loading="lazy" />
+              </div>
+            </div>
+            <div class="screen-meta">
+              <h3>الإعدادات والتنبيهات</h3>
+              <p>تخصيص هدف الخطوات اليومي، التبديل الفوري بين العربية والإنجليزية، وتذكيرات محلية لطيفة.</p>
+            </div>
+          </article>
+
+          <article class="screen-slide" data-slide-index="4">
+            <div class="phone-mockup gallery-phone">
+              <div class="phone-speaker" aria-hidden="true"></div>
+              <div class="phone-screen screenshot-slot">
+                <img decoding="async" src="../assets/screen-share.png" alt="شاشة بطاقة المشاركة" class="screenshot-img" width="270" height="480" loading="lazy" />
+              </div>
+            </div>
+            <div class="screen-meta">
+              <h3>بطاقة المشاركة</h3>
+              <p>تصدير بطاقة إنجاز واضحة للكابيبارا محلياً دون تسريب أي بيانات وصفية.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots" role="group" aria-label="اختر شاشة التطبيق">
+          <button type="button" class="dot is-active" data-dot="0" aria-label="الشاشة 1"></button>
+          <button type="button" class="dot" data-dot="1" aria-label="الشاشة 2"></button>
+          <button type="button" class="dot" data-dot="2" aria-label="الشاشة 3"></button>
+          <button type="button" class="dot" data-dot="3" aria-label="الشاشة 4"></button>
+          <button type="button" class="dot" data-dot="4" aria-label="الشاشة 5"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Architecture & Features -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">الهندسة والثقة</span>
+          <h2 class="section-title">صُمم للمتعة، وهُندس للخصوصية</h2>
+          <p class="section-subtitle">كل قرار معماري داخل ستيبيبارا يحمي بطاريتك، ودقة خطواتك، وبياناتك الشخصية.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-green" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                </svg>
+              </div>
+              <span class="bento-tag num-ltr">READ_STEPS</span>
+            </div>
+            <h3>مدعوم بـ Google Health Connect</h3>
+            <p>يقرأ عدد خطواتك اليومية مباشرة من Android Health Connect (READ_STEPS) بدقة عالية ودون استنزاف للبطارية.</p>
+            <div class="bento-proof-row num-ltr">
+              <span class="proof-pill proof-ok">Health Connect API</span>
+              <span class="proof-pill">استهلاك بطارية منخفض</span>
+              <span class="proof-pill">متوافق مع الساعات</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-brown" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                </svg>
+              </div>
+              <span class="bento-tag num-ltr">1 → 8</span>
+            </div>
+            <h3>8 مراحل تطور لطيفة للكابيبارا</h3>
+            <p>انمُ من الحصاة الصغيرة إلى أسطورة الدرب مع كل خطوة. التطور الإجمالي دائم ولا يتراجع أبداً.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-slate" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <span class="bento-tag num-ltr">0 KB Cloud</span>
+            </div>
+            <h3>يعمل دون إنترنت وبخصوصية</h3>
+            <p>بدون إذن INTERNET في التطبيق، وبدون حسابات أو تحليلات أو إعلانات. لا شيء يغادر هاتفك أبداً.</p>
+          </article>
+
+          <article class="bento-card bento-wide reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-gold" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/>
+                </svg>
+              </div>
+              <span class="bento-tag num-ltr">LTR ↔ RTL • 0–9</span>
+            </div>
+            <h3>دعم كامل ثنائي اللغة (العربية / الإنجليزية)</h3>
+            <p>تخطيطات أصلية بالعربية (RTL) والإنجليزية (LTR) مع الحفاظ على وضوح الأرقام الغربية 0–9 في كل الشاشات.</p>
+            <div class="bento-proof-row num-ltr">
+              <span class="proof-pill">خطوط النظام</span>
+              <span class="proof-pill">عربي RTL أصلي</span>
+              <span class="proof-pill">أرقام غربية 0–9</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Simulator + 8 Stages -->
+    <section class="section stages-section" id="stages">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">تطور الرفيق</span>
+          <h2 class="section-title">تعرّف على مراحل تطور الكابيبارا الثماني</h2>
+          <p class="section-subtitle">كل خطوة حقيقية تدفع رفيقك للأمام — المراحل الإجمالية دائمة ولا تتراجع أبداً.</p>
+        </div>
+
+        <div class="simulator-card reveal" aria-label="محاكي تطور الخطوات التفاعلي">
+          <div class="simulator-visual">
+            <div class="simulator-well">
+              <img decoding="async" id="sim-stage-img" src="../assets/orange_ba5d2a7b.webp" alt="معاينة مرحلة الكابيبارا في المحاكي" width="190" height="190" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="simulator-controls">
+            <div class="sim-header-row">
+              <div>
+                <span class="section-eyebrow">المحاكي التفاعلي</span>
+                <h3 id="sim-stage-title">المرحلة 6 — المرج الذهبي</h3>
+              </div>
+              <div class="sim-step-readout">
+                <strong class="num-ltr" id="sim-step-value">1,000,000</strong>
+                <span>خطوة</span>
+              </div>
+            </div>
+
+            <p class="sim-desc" id="sim-stage-desc">مليون خطوة إجمالية، احتفال بهدوء ذهبي.</p>
+
+            <label class="sim-slider-label" for="step-simulator-slider">اسحب لاختبار مراحل الخطوات الإجمالية (<span class="num-ltr">0 – 5,000,000</span>):</label>
+            <input type="range" id="step-simulator-slider" class="sim-slider" min="0" max="5000000" step="5000" value="1000000" />
+
+            <div class="sim-dropdowns-bar">
+              <div class="sim-dropdown" data-dropdown>
+                <button type="button" class="sim-dropdown-btn" id="sim-stage-dropdown-btn" aria-expanded="false" aria-controls="sim-stage-dropdown-menu">
+                  <span id="sim-stage-dropdown-label">الانتقال إلى المرحلة: 6 — المرج الذهبي</span>
+                  <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="sim-dropdown-menu" id="sim-stage-dropdown-menu" hidden>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="0"><span>1. الحصاة الصغيرة</span><small class="num-ltr">0</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="25000"><span>2. الماشي الفضولي</span><small class="num-ltr">25,000</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="100000"><span>3. متنزّه الحدائق</span><small class="num-ltr">100,000</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="250000"><span>4. العدّاء السعيد</span><small class="num-ltr">250,000</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="500000"><span>5. مستكشف الدروب</span><small class="num-ltr">500,000</small></button>
+                  <button type="button" class="sim-dropdown-item is-active" data-sim-steps="1000000"><span>6. المرج الذهبي</span><small class="num-ltr">1,000,000</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="2000000"><span>7. بطل الشمس</span><small class="num-ltr">2,000,000</small></button>
+                  <button type="button" class="sim-dropdown-item" data-sim-steps="5000000"><span>8. أسطورة الدرب</span><small class="num-ltr">5,000,000</small></button>
+                </div>
+              </div>
+
+              <div class="sim-dropdown" data-dropdown>
+                <button type="button" class="sim-dropdown-btn" id="sim-pose-dropdown-btn" aria-expanded="false" aria-controls="sim-pose-dropdown-menu">
+                  <span id="sim-pose-dropdown-label">معاينة الوضعيات الحية</span>
+                  <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="sim-dropdown-menu" id="sim-pose-dropdown-menu" hidden>
+                  <button type="button" class="sim-dropdown-item" data-pose-img="../assets/idle_big_ebc63c77.webp" data-pose-name="تحية اليوم" data-pose-desc="رد فعل صباحي لطيف يُعالج على الجهاز فقط."><span>تحية اليوم</span><small>وضعية</small></button>
+                  <button type="button" class="sim-dropdown-item" data-pose-img="../assets/lying_leaf_7be9e130.webp" data-pose-name="استراحة هادئة" data-pose-desc="وضعية استرخاء بين جولات المشي."><span>استراحة هادئة</span><small>وضعية</small></button>
+                  <button type="button" class="sim-dropdown-item" data-pose-img="../assets/run_b_ec52f459.webp" data-pose-name="خطوة نشطة" data-pose-desc="حركة نشطة مدفوعة بمستشعر التسارع الفوري."><span>خطوة نشطة</span><small>وضعية</small></button>
+                  <button type="button" class="sim-dropdown-item" data-pose-img="../assets/shy_3822882e.webp" data-pose-name="توقف خجول" data-pose-desc="تفاعل لطيف عند التوقف المؤقت."><span>توقف خجول</span><small>وضعية</small></button>
+                  <button type="button" class="sim-dropdown-item" data-pose-img="../assets/portrait_7249d7e2.webp" data-pose-name="شارة الملف" data-pose-desc="صورة شخصية واضحة لرفيقك."><span>شارة الملف</span><small>وضعية</small></button>
+                </div>
+              </div>
+
+              <button type="button" class="sim-dropdown-btn" id="toggle-stages-btn" aria-expanded="false" aria-controls="stages-drawer-panel">
+                <span>عرض المراحل الثماني</span>
+                <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stages-drawer-panel" id="stages-drawer-panel" hidden>
+          <div class="stages-grid">
+          <article class="stage-card reveal" data-stage-card="1">
+            <div class="stage-card-top"><span class="stage-num num-ltr">المرحلة 1</span><span class="stage-steps num-ltr">0+ خطوة</span></div>
+            <div class="stage-media-well"><img decoding="async" src="../assets/sleep_a_3a38b74a.webp" alt="المرحلة 1 الحصاة الصغيرة" class="stage-art" width="220" height="220" loading="lazy" /></div>
+            <h3>الحصاة الصغيرة</h3>
+            <p>بداية رحلة المشي معاً بخطوات هادئة.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="2">
+            <div class="stage-card-top"><span class="stage-num num-ltr">المرحلة 2</span><span class="stage-steps num-ltr">25,000+ خطوة</span></div>
+            <div class="stage-media-well"><img decoding="async" src="../assets/sleep_b_e0ef7a92.webp" alt="المرحلة 2 الماشي الفضولي" class="stage-art" width="220" height="220" loading="lazy" /></div>
+            <h3>الماشي الفضولي</h3>
+            <p>ينمو الفضول مع أول 25,000 خطوة في مسيرتك.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="3">
+            <div class="stage-card-top"><span class="stage-num num-ltr">المرحلة 3</span><span class="stage-steps num-ltr">100,000+ خطوة</span></div>
+            <div class="stage-media-well"><img decoding="async" src="../assets/chill_side_e6fe0e9e.webp" alt="المرحلة 3 متنزّه الحدائق" class="stage-art" width="220" height="220" loading="lazy" /></div>
+            <h3>متنزّه الحدائق</h3>
+            <p>رفيق هادئ للحدائق والمسارات اليومية.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="4">
+            <div class="stage-card-top"><span class="stage-num num-ltr">المرحلة 4</span><span class="stage-steps num-ltr">250,000+ خطوة</span></div>
+            <div class="stage-media-well"><img decoding="async" src="../assets/idle_stand_fde3e00b.webp" alt="المرحلة 4 العدّاء السعيد" class="stage-art" width="220" height="220" loading="lazy" /></div>
+            <h3>العدّاء السعيد</h3>
+            <p>زخم مبهج بُني من ربع مليون خطوة.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="5">
+            <div class="stage-card-top"><span class="stage-num num-ltr">المرحلة 5</span><span class="stage-steps num-ltr">500,000+ خطوة</span></div>
+            <div class="stage-media-well"><img decoding="async" src="../assets/walk_9ef9ecc5.webp" alt="المرحلة 5 مستكشف الدروب" class="stage-art" width="220" height="220" loading="lazy" /></div>
+            <h3>مستكشف الدروب</h3>
+            <p>نصف مليون خطوة إجمالية في الرحلة.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="6">
+            <div class="stage-card-top"><span class="stage-num num-ltr">المرحلة 6</span><span class="stage-steps num-ltr">1,000,000+ خطوة</span></div>
+            <div class="stage-media-well"><img decoding="async" src="../assets/orange_ba5d2a7b.webp" alt="المرحلة 6 المرج الذهبي" class="stage-art" width="220" height="220" loading="lazy" /></div>
+            <h3>المرج الذهبي</h3>
+            <p>مليون خطوة إجمالية، احتفال بهدوء ذهبي.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="7">
+            <div class="stage-card-top"><span class="stage-num num-ltr">المرحلة 7</span><span class="stage-steps num-ltr">2,000,000+ خطوة</span></div>
+            <div class="stage-media-well"><img decoding="async" src="../assets/run_a_9320a3e0.webp" alt="المرحلة 7 بطل الشمس" class="stage-art" width="220" height="220" loading="lazy" /></div>
+            <h3>بطل الشمس</h3>
+            <p>مليونا خطوة إجمالية من الزخم المشترك.</p>
+          </article>
+
+          <article class="stage-card reveal" data-stage-card="8">
+            <div class="stage-card-top"><span class="stage-num num-ltr">المرحلة 8</span><span class="stage-steps num-ltr">5,000,000+ خطوة</span></div>
+            <div class="stage-media-well"><img decoding="async" src="../assets/flex_0ea2edb8.webp" alt="المرحلة 8 أسطورة الدرب" class="stage-art" width="220" height="220" loading="lazy" /></div>
+            <h3>أسطورة الدرب</h3>
+            <p>خمسة ملايين خطوة إجمالية — أسطورة الدرب.</p>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Data Safety -->
+    <section class="section safety-section" id="data-safety">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">أمان البيانات في Google Play</span>
+          <h2 class="section-title">أذونات شفافة وصفر جمع بيانات</h2>
+          <p class="section-subtitle">مصمم ليتجاوز متطلبات أمان البيانات في Google Play وسياسات Health Connect.</p>
+        </div>
+
+        <div class="safety-matrix reveal">
+          <div class="safety-row">
+            <div class="safety-label">البيانات الشخصية المجمعة</div>
+            <div class="safety-value safety-good">لا شيء (0 عناصر مجمعة)</div>
+          </div>
+          <div class="safety-row">
+            <div class="safety-label">المشاركة مع أطراف ثالثة</div>
+            <div class="safety-value safety-good">لا شيء (0 حزم خارجية)</div>
+          </div>
+          <div class="safety-row">
+            <div class="safety-label">نطاق Google Health Connect</div>
+            <div class="safety-value num-ltr">READ_STEPS (للقراءة فقط، محلياً)</div>
+          </div>
+          <div class="safety-row">
+            <div class="safety-label">إذن الشبكة في أندرويد</div>
+            <div class="safety-value">إذن <code class="num-ltr">INTERNET</code> محذوف من ملف التطبيق</div>
+          </div>
+          <div class="safety-row">
+            <div class="safety-label">مستشعر الحركة / التسارع</div>
+            <div class="safety-value">يُعالج في الذاكرة المؤقتة (RAM) فقط ولا يُحفظ</div>
+          </div>
+          <div class="safety-row">
+            <div class="safety-label">رابط الخصوصية المخصص</div>
+            <div class="safety-value">
+              <a href="privacy.html" class="safety-link num-ltr">ar/privacy.html</a>
+              <span aria-hidden="true"> • </span>
+              <button type="button" class="safety-link-btn" data-open-privacy="true">عرض سريع</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">إجابات ومساعدة</span>
+          <h2 class="section-title">الأسئلة الشائعة</h2>
+          <p class="section-subtitle">كل ما يحتاج المستخدمون ومراجعو Google Play معرفته عن ستيبيبارا.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>كيف يحسب ستيبيبارا خطواتي اليومية؟</summary>
+            <p>يقرأ ستيبيبارا عدد خطواتك اليومية مباشرة من Google Health Connect باستخدام إذن القراءة فقط READ_STEPS، مما يقلل استهلاك البطارية أثناء القراءة المحلية من أندرويد والساعات المتوافقة.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل يعمل ستيبيبارا فعلاً دون إنترنت ودون حساب؟</summary>
+            <p>نعم. يستغني تطبيق أندرويد عن إذن android.permission.INTERNET بالكامل، ولا يطلب تسجيل دخول، ولا يحتوي على إعلانات أو تحليلات، ولا يرسل أي بيانات خارج هاتفك.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل يمكن أن تتراجع مرحلة تطور الكابيبارا؟</summary>
+            <p>لا. التطور يعتمد على مجموع خطواتك الإجمالي وهو دائم — بمجرد فتح مرحلة جديدة لا يتراجع موتشي أبداً.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>هل يدعم ستيبيبارا اللغة العربية RTL والأرقام الغربية؟</summary>
+            <p>نعم. يوفر التطبيق والموقع صفحات منفصلة بالعربية (RTL) والإنجليزية (LTR) مع الحفاظ على وضوح الأرقام الغربية 0–9 في عدادات الخطوات والمراحل.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Policy Hub -->
+    <section class="section privacy-banner-section">
+      <div class="container">
+        <div class="privacy-callout reveal">
+          <div class="privacy-callout-copy">
+            <span class="section-eyebrow">الامتثال لمتجر Google Play</span>
+            <h2>خطواتك ملك لك وحدك.</h2>
+            <p>يستغني ستيبيبارا تماماً عن إذن INTERNET، ويستخدم READ_STEPS في Health Connect محلياً فقط، ولا يخزن أو يرسل بيانات مستشعر التسارع.</p>
+          </div>
+          <div class="privacy-callout-actions">
+            <a href="privacy.html" class="btn btn-primary">اقرأ سياسة الخصوصية الكاملة</a>
+            <div class="policy-dropdown" data-dropdown>
+              <button type="button" class="btn btn-glass" aria-expanded="false" aria-controls="policy-docs-menu">
+                <span>وثائق الامتثال</span>
+                <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="policy-dropdown-menu" id="policy-docs-menu" hidden>
+                <a href="privacy.html"><strong>سياسة الخصوصية</strong><span>الإفصاح القانوني والمعالجة المحلية</span></a>
+                <a href="data-safety.html"><strong>أمان البيانات</strong><span>صفر بيانات مجمعة أو مشاركة</span></a>
+                <a href="health-connect-disclosure.html"><strong>إفصاح Health Connect</strong><span>نطاق READ_STEPS المحدود</span></a>
+                <a href="data-deletion.html"><strong>دليل حذف البيانات</strong><span>مسح البيانات وإلغاء الأذونات</span></a>
+                <a href="terms.html"><strong>شروط الاستخدام</strong><span>الترخيص وشروط الخدمة</span></a>
+                <a href="disclaimer.html"><strong>الصحة وسهولة الوصول</strong><span>معايير RTL والوصول</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Preview -->
+    <section class="section blog-section" id="blog-preview" aria-labelledby="blog-preview-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">مدونة ستيبيبارا</span>
+          <h2 id="blog-preview-heading">أدلة حول الخصوصية دون إنترنت، Health Connect وعادات المشي</h2>
+          <p>مقالات عملية حول عدّادات الخطوات دون إنترنت، كفاءة البطارية، تصميم العربية RTL، والاستمرار في المشي اليومي.</p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-card-media"><img decoding="async" src="../assets/orange_ba5d2a7b.webp" alt="الخصوصية في عداد الخطوات دون إنترنت" width="220" height="160" loading="lazy" /></div>
+            <div class="blog-card-body">
+              <div class="blog-meta-row"><span class="blog-tag">الخصوصية والأمان</span><time datetime="2026-12-20" class="num-ltr">2026-12-20</time></div>
+              <h3><a href="blog/offline-step-counter-android-privacy.html">لماذا تختار عدّاد خطوات لأندرويد دون إنترنت ودون إذن الشبكة</a></h3>
+              <p>كيف يحوّل الاستغناء عن إذن <code>android.permission.INTERNET</code> الخصوصية من وعد إلى حماية تقنية.</p>
+              <a href="blog/offline-step-counter-android-privacy.html" class="blog-read-more">اقرأ الدليل ←</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-media"><img decoding="async" src="../assets/walk_9ef9ecc5.webp" alt="دليل Google Health Connect READ_STEPS" width="220" height="160" loading="lazy" /></div>
+            <div class="blog-card-body">
+              <div class="blog-meta-row"><span class="blog-tag">Health Connect</span><time datetime="2026-12-16" class="num-ltr">2026-12-16</time></div>
+              <h3><a href="blog/google-health-connect-read-steps-guide.html">كيف يعمل إذن READ_STEPS في Google Health Connect: دليل الخصوصية والإعداد</a></h3>
+              <p>خطوات إعداد قراءة الخطوات من هاتفك أو ساعتك الذكية وفهم قواعد الاستخدام المحدود.</p>
+              <a href="blog/google-health-connect-read-steps-guide.html" class="blog-read-more">اقرأ الدليل ←</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-media"><img decoding="async" src="../assets/flex_0ea2edb8.webp" alt="بناء عادة مشي يومية مع رفيق لا يتراجع" width="220" height="160" loading="lazy" /></div>
+            <div class="blog-card-body">
+              <div class="blog-meta-row"><span class="blog-tag">عادات المشي</span><time datetime="2026-12-12" class="num-ltr">2026-12-12</time></div>
+              <h3><a href="blog/gamified-walking-habits-virtual-pet.html">بناء عادة مشي يومية مع رفيق لا يتراجع أبداً</a></h3>
+              <p>لماذا تنجح المراحل الثماني المبهجة دون تصفير التقدم لبناء عادة مشي طويلة الأمد.</p>
+              <a href="blog/gamified-walking-habits-virtual-pet.html" class="blog-read-more">اقرأ الدليل ←</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="center-actions">
+          <a href="blog/index.html" class="btn btn-secondary">تصفح المدونة الكاملة (5 أدلة)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid footer-grid-4">
+      <div class="footer-brand-col">
+        <div class="brand">
+          <div class="brand-avatar-wrap"><img decoding="async" src="../assets/portrait_7249d7e2.webp" alt="شعار الكابيبارا ستيبيبارا" class="brand-icon" width="40" height="40" loading="lazy" /></div>
+          <div class="brand-text"><span class="brand-name">ستيبيبارا</span><span class="brand-tag">رفيق مشي دون إنترنت</span></div>
+        </div>
+        <p class="footer-tagline">امشِ يومياً، طوّر الكابيبارا الخاص بك، واحتفظ ببياناتك الصحية على جهازك.</p>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-col-title">روابط سريعة</h3>
+        <ul>
+          <li><a href="#features">البنية</a></li>
+          <li><a href="#screens">الشاشات</a></li>
+          <li><a href="#demo">العرض</a></li>
+          <li><a href="#stages">8 مراحل</a></li>
+          <li><a href="blog/index.html">المدونة</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+          <li><a href="../rss-ar.xml">خلاصة RSS</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-col-title">الامتثال والسياسات</h3>
+        <ul>
+          <li><a href="privacy.html">سياسة الخصوصية</a></li>
+          <li><a href="terms.html">شروط الاستخدام</a></li>
+          <li><a href="data-safety.html">أمان البيانات</a></li>
+          <li><a href="data-deletion.html">حذف البيانات</a></li>
+          <li><a href="health-connect-disclosure.html">إفصاح Health Connect</a></li>
+          <li><a href="disclaimer.html">الصحة وسهولة الوصول</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-support-col">
+        <h3 class="footer-col-title">الدعم والتواصل</h3>
+        <p>هل لديك أسئلة حول ستيبيبارا أو أذونات Health Connect؟</p>
+        <div class="support-email-row">
+          <span class="support-email support-pending" data-support-email-text>سيُعلن بريد الدعم هنا قبل الإطلاق.</span>
+          <button type="button" class="copy-email-btn" data-copy-email="" hidden disabled>نسخ</button>
+        </div>
+        <div class="footer-social-links" data-social-links aria-label="حسابات ستيبيبارا الاجتماعية">
+          <a href="https://youtube.com/@steppybara?si=7d97b-xMPjTtLM-K" data-social="youtube" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://www.tiktok.com/@steppybar3" data-social="tiktok" target="_blank" rel="noopener noreferrer">TikTok</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="num-ltr">© 2026 Steppybara. جميع الحقوق محفوظة.</p>
+      <p class="footer-note">التطبيق يعمل دون إنترنت • بدون حسابات • بدون إعلانات</p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">الخصوصية أولاً</span>
+          <h2 id="privacy-modal-title">سياسة خصوصية ستيبيبارا</h2>
+          <p class="modal-updated num-ltr">تاريخ السريان: 2026-12-30 • آخر تحديث: 2026-12-30</p>
+        </div>
+        <button type="button" id="close-privacy-btn" class="modal-close-btn" aria-label="إغلاق سياسة الخصوصية">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="privacy-summary-box">يعمل تطبيق ستيبيبارا دون إنترنت: بدون حسابات، بدون إعلانات، وبدون رفع للبيانات الصحية. هذا الموقع صفحات ثابتة قد يسجل مزود الاستضافة طلبات زيارتها الاعتيادية (راجع السياسة الكاملة).</div>
+
+        <section class="policy-block">
+          <h3>1. Google Health Connect (READ_STEPS)</h3>
+          <p>يطلب ستيبيبارا إذن READ_STEPS فقط لقراءة وعرض خطواتك اليومية محلياً على جهازك، وحساب تقدم هدفك اليومي، وفتح مراحل تطور الكابيبارا. لا يتم رفع سجلاتك أو مشاركتها أبداً.</p>
+        </section>
+
+        <section class="policy-block">
+          <h3>2. عدم وجود إذن إنترنت أو تخزين سحابي</h3>
+          <p>يستغني تطبيق ستيبيبارا عن إذن android.permission.INTERNET بالكامل، لذا لا يمكن لأي بيانات شخصية أو مقاييس استخدام أو تقارير أعطال مغادرة هاتفك.</p>
+        </section>
+
+        <section class="policy-block">
+          <h3>3. استخدام مستشعر التسارع على الجهاز</h3>
+          <p>أثناء فتح التطبيق، تُعالج قراءات مستشعر التسارع في الذاكرة المؤقتة فقط لتحريك وضعيات الكابيبارا ولا تُحفظ أو تُرسل.</p>
+        </section>
+
+        <section class="policy-block">
+          <h3>4. التخزين المحلي وتحكم المستخدم</h3>
+          <p>تُحفظ أهدافك اليومية وتفضيل اللغة والمراحل المفتوحة داخل مساحة التطبيق الخاصة على جهازك فقط، وتُحذف فوراً عند إلغاء تثبيت التطبيق.</p>
+        </section>
+
+        <section class="policy-block">
+          <h3>5. هذا الموقع الإلكتروني</h3>
+          <p>هذا الموقع صفحات ثابتة بدون حسابات أو تحليلات أو ملفات تعريف ارتباط ولا يستخدم التخزين المحلي في المتصفح. قد يسجل مزود الاستضافة طلبات الزيارة الاعتيادية.</p>
+        </section>
+
+        <section class="policy-block">
+          <h3>6. التواصل والدعم</h3>
+          <p>للاستفسار حول هذه السياسة أو أمان البيانات، راجع قسم التواصل في صفحة سياسة الخصوصية الكاملة:</p>
+          <div class="support-email-row">
+            <span class="support-email support-pending" data-support-email-text>سيُعلن بريد الدعم هنا قبل الإطلاق.</span>
+            <button type="button" class="copy-email-btn" data-copy-email="" hidden disabled>نسخ</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="modal-footer">
+        <a href="privacy.html" class="btn btn-secondary">فتح الصفحة الكاملة</a>
+        <button type="button" class="btn btn-primary" id="privacy-done-btn">حسناً</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="../site-config.js" defer></script>
+  <script src="../site.js" defer></script>
+</body>
+</html>

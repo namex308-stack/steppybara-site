@@ -1,0 +1,27 @@
+# Steppybara
+
+> Steppybara is an emotional Android walking companion (coming soon on Google Play; not yet published). Genuine steps, read locally through Google Health Connect (READ_STEPS), permanently grow Mochi the capybara through 8 lifetime stages that never regress. No accounts, no ads, no health-data upload. This website is static marketing/policy/support pages only — no dashboard, accounts, backend, or API.
+
+## Canonical stage model
+Eight permanent lifetime stages at 0 (Little Pebble), 25,000 (Curious Walker), 100,000 (Park Stroller), 250,000 (Happy Trotter), 500,000 (Trail Hiker), 1,000,000 (Golden Meadow), 2,000,000 (Sunlit Champion), and 5,000,000 (Legend of the Path) steps. Daily goals and poses do not change or regress a stage. There are no pet chores, guilt mechanics, pet death, or pay-to-evolve mechanics.
+
+## English pages
+- [Home](https://steppybara.site/)
+- [Blog](https://steppybara.site/blog/)
+- [Privacy Policy](https://steppybara.site/privacy.html)
+- [Terms of Service](https://steppybara.site/terms.html)
+- [Data Safety](https://steppybara.site/data-safety.html)
+- [Data Deletion](https://steppybara.site/data-deletion.html)
+- [Health Connect Disclosure](https://steppybara.site/health-connect-disclosure.html)
+- [Health & Accessibility Disclaimer](https://steppybara.site/disclaimer.html)
+
+## Arabic pages (العربية)
+- [الرئيسية](https://steppybara.site/ar/)
+- [المدونة](https://steppybara.site/ar/blog/)
+- [سياسة الخصوصية](https://steppybara.site/ar/privacy.html)
+- [شروط الاستخدام](https://steppybara.site/ar/terms.html)
+
+## Feeds
+- [Sitemap](https://steppybara.site/sitemap.xml)
+- [RSS (English)](https://steppybara.site/rss.xml)
+- [RSS (Arabic)](https://steppybara.site/rss-ar.xml)
