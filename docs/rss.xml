@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Steppybara Blog — Offline Privacy, Health Connect &amp; Walking Habits</title>
+    <link>https://steppybara.site/blog/</link>
+    <description>Guides on offline step tracking, Google Health Connect READ_STEPS, and gentle daily walking habits.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <atom:link href="https://steppybara.site/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Choose an Offline Step Counter for Android With No Internet Permission</title>
+      <link>https://steppybara.site/blog/offline-step-counter-android-privacy.html</link>
+      <guid isPermaLink="true">https://steppybara.site/blog/offline-step-counter-android-privacy.html</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <description>How omitting android.permission.INTERNET protects your daily steps on Android by design.</description>
+    </item>
+    <item>
+      <title>How Google Health Connect READ_STEPS Works: A Complete Privacy &amp; Setup Guide</title>
+      <link>https://steppybara.site/blog/google-health-connect-read-steps-guide.html</link>
+      <guid isPermaLink="true">https://steppybara.site/blog/google-health-connect-read-steps-guide.html</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Step-by-step instructions to grant read-only step access and understand Health Connect Limited Use rules.</description>
+    </item>
+    <item>
+      <title>Building a Daily Walking Habit With a Companion That Never Regresses</title>
+      <link>https://steppybara.site/blog/gamified-walking-habits-virtual-pet.html</link>
+      <guid isPermaLink="true">https://steppybara.site/blog/gamified-walking-habits-virtual-pet.html</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Why 8 permanent lifetime stages work without stage resets or guilt.</description>
+    </item>
+    <item>
+      <title>Designing a Bilingual English &amp; Arabic RTL Fitness App With Western Numerals</title>
+      <link>https://steppybara.site/blog/arabic-rtl-fitness-app-design.html</link>
+      <guid isPermaLink="true">https://steppybara.site/blog/arabic-rtl-fitness-app-design.html</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Native LTR/RTL layouts with system typography and clear Western 0-9 numerals in both languages.</description>
+    </item>
+    <item>
+      <title>How Offline Health Connect Pedometer Apps Save Android Battery Life</title>
+      <link>https://steppybara.site/blog/battery-friendly-pedometer-android.html</link>
+      <guid isPermaLink="true">https://steppybara.site/blog/battery-friendly-pedometer-android.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Why avoiding GPS polling, network uploads, and ad SDKs keeps your Android battery lasting longer.</description>
+    </item>
+  </channel>
+</rss>

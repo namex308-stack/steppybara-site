@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self' 'sha256-pyzlfhqP8mjAauh4KQ3FApAtYSUSVGakThpllTwCwpo='; style-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; worker-src 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Steppybara Blog — Offline Privacy, Health Connect &amp; Walking Habits</title>
+  <link rel="canonical" href="https://steppybara.site/blog/" />
+  <link rel="alternate" hreflang="en" href="https://steppybara.site/blog/" />
+  <link rel="alternate" hreflang="ar" href="https://steppybara.site/ar/blog/" />
+  <link rel="alternate" hreflang="x-default" href="https://steppybara.site/blog/" />
+  <meta name="description" content="Guides on offline step tracking, Google Health Connect READ_STEPS, battery efficiency, Arabic RTL design, and gentle daily walking habits." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#1F6E43" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://steppybara.site/blog/" />
+  <meta property="og:title" content="Steppybara Blog — Offline Privacy, Health Connect &amp; Walking Habits" />
+  <meta property="og:description" content="Guides on offline step tracking, Google Health Connect READ_STEPS, battery efficiency, Arabic RTL design, and gentle daily walking habits." />
+  <meta property="og:image" content="https://steppybara.site/assets/orange_ba5d2a7b.webp" />
+  <link rel="stylesheet" href="../styles.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Steppybara Blog — Offline Privacy, Health Connect & Walking Habits",
+  "url": "https://steppybara.site/blog/",
+  "inLanguage": "en",
+  "description": "Guides on offline step tracking, Google Health Connect READ_STEPS, battery efficiency, Arabic RTL design, and gentle daily walking habits."
+}
+  </script>
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta name="twitter:title" content="Steppybara Blog — Offline Privacy, Health Connect &amp; Walking Habits" />
+  <meta name="twitter:description" content="Guides on offline step tracking, Google Health Connect READ_STEPS, battery efficiency, Arabic RTL design, and gentle daily walking habits." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="Steppybara Blog RSS" href="../rss.xml" />
+</head>
+<body data-page="blog">
+  <a class="skip-link" href="#blog-main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand" aria-label="Steppybara Home">
+        <div class="brand-avatar-wrap"><img decoding="async" src="../assets/portrait_7249d7e2.webp" alt="Steppybara mascot portrait" class="brand-icon" width="40" height="40" /></div>
+        <div class="brand-text"><span class="brand-name">Steppybara</span><span class="brand-tag">Offline Step Companion</span></div>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="../blog/index.html" aria-current="page">Blog</a>
+        <a href="../data-safety.html">Data Safety</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="lang-toggle" href="../ar/blog/index.html" hreflang="ar" lang="ar" aria-label="Switch language to Arabic">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <span>العربية</span>
+        </a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span class="menu-bar"></span><span class="menu-bar"></span><span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog/index.html">Blog</a>
+        <a href="../data-safety.html">Data Safety</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="blog-hero">
+    <div class="container blog-hero-inner">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <ol class="breadcrumb-list">
+          <li><a href="../index.html">Home</a></li>
+          <li aria-current="page">Blog</li>
+        </ol>
+      </nav>
+      <span class="section-eyebrow">Steppybara Journal</span>
+      <h1>Offline Privacy, Health Connect &amp; Better Walking Habits</h1>
+      <p>Deep dives from the Steppybara team on private Android pedometer architecture, Google Health Connect READ_STEPS compliance, battery efficiency, Arabic RTL UX, and gentle daily motivation.</p>
+    </div>
+  </section>
+
+  <main id="blog-main" class="section">
+    <div class="container">
+      <!-- Featured Article -->
+      <a href="../blog/offline-step-counter-android-privacy.html" class="blog-featured-card">
+        <div class="blog-featured-media">
+          <img decoding="async" src="../assets/orange_ba5d2a7b.webp" alt="Steppybara capybara balancing a tangerine" width="260" height="220" />
+        </div>
+        <div class="blog-featured-body">
+          <div class="blog-meta-row">
+            <span class="blog-tag">Featured • Privacy</span>
+            <time datetime="2026-12-20" class="num-ltr">2026-12-20</time>
+            <span>• 5 min read</span>
+          </div>
+          <h2>Why Choose an Offline Step Counter for Android With No Internet Permission</h2>
+          <p>Most free pedometer apps quietly bundle ad SDKs, location tracking, and cloud accounts. Learn how omitting android.permission.INTERNET delivers privacy by design for your daily steps.</p>
+          <span class="blog-read-more">Read full article →</span>
+        </div>
+      </a>
+
+      <!-- Filter & Search Controls -->
+      <div class="blog-controls">
+        <div class="blog-filters" role="group" aria-label="Filter articles by category">
+          <button type="button" class="blog-filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="blog-filter-btn" data-filter="privacy">Privacy &amp; Security</button>
+          <button type="button" class="blog-filter-btn" data-filter="health-connect">Health Connect</button>
+          <button type="button" class="blog-filter-btn" data-filter="habits">Walking Habits</button>
+          <button type="button" class="blog-filter-btn" data-filter="architecture">App Architecture</button>
+        </div>
+        <div class="blog-search-wrap">
+          <input type="search" id="blog-search" class="blog-search-input" placeholder="Search articles..." aria-label="Search blog articles" />
+        </div>
+      </div>
+
+      <!-- Article Grid -->
+      <div class="blog-grid">
+        <article class="blog-card" data-category="privacy">
+          <div class="blog-card-media">
+            <img decoding="async" src="../assets/orange_ba5d2a7b.webp" alt="Offline Android step counter privacy illustration" width="220" height="160" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta-row">
+              <span class="blog-tag">Privacy &amp; Security</span>
+              <time datetime="2026-12-20" class="num-ltr">2026-12-20</time>
+            </div>
+            <h3><a href="../blog/offline-step-counter-android-privacy.html">Why Choose an Offline Step Counter for Android With No Internet Permission</a></h3>
+            <p>A practical comparison between ad-supported fitness apps and zero-network Android pedometers built with privacy by manifest.</p>
+            <a href="../blog/offline-step-counter-android-privacy.html" class="blog-read-more">Read guide →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="health-connect">
+          <div class="blog-card-media">
+            <img decoding="async" src="../assets/walk_9ef9ecc5.webp" alt="Capybara walking, steps read via Health Connect" width="220" height="160" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta-row">
+              <span class="blog-tag">Health Connect</span>
+              <time datetime="2026-12-16" class="num-ltr">2026-12-16</time>
+            </div>
+            <h3><a href="../blog/google-health-connect-read-steps-guide.html">How Google Health Connect READ_STEPS Works: A Complete Privacy &amp; Setup Guide</a></h3>
+            <p>Step-by-step instructions to grant read-only step access, understand Limited Use rules, and read steps from your watch or phone.</p>
+            <a href="../blog/google-health-connect-read-steps-guide.html" class="blog-read-more">Read guide →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="habits">
+          <div class="blog-card-media">
+            <img decoding="async" src="../assets/flex_0ea2edb8.webp" alt="Legend of the Path Capybara evolution stage 8" width="220" height="160" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta-row">
+              <span class="blog-tag">Walking Habits</span>
+              <time datetime="2026-12-12" class="num-ltr">2026-12-12</time>
+            </div>
+            <h3><a href="../blog/gamified-walking-habits-virtual-pet.html">Building a Daily Walking Habit With a Companion That Never Regresses</a></h3>
+            <p>Why gentle positive reinforcement and 8 milestone stages work without stage resets or guilt for sustainable daily walking.</p>
+            <a href="../blog/gamified-walking-habits-virtual-pet.html" class="blog-read-more">Read guide →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="architecture">
+          <div class="blog-card-media">
+            <img decoding="async" src="../assets/idle_stand_fde3e00b.webp" alt="Steppybara ready companion standing pose" width="220" height="160" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta-row">
+              <span class="blog-tag">App Architecture</span>
+              <time datetime="2026-12-08" class="num-ltr">2026-12-08</time>
+            </div>
+            <h3><a href="../blog/arabic-rtl-fitness-app-design.html">Designing a Bilingual English &amp; Arabic RTL Fitness App With Western Numerals</a></h3>
+            <p>How we engineered native Compose and CSS logical layouts, system typography, and clean 0–9 digit formatting in both languages.</p>
+            <a href="../blog/arabic-rtl-fitness-app-design.html" class="blog-read-more">Read guide →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" data-category="architecture">
+          <div class="blog-card-media">
+            <img decoding="async" src="../assets/sleep_b_e0ef7a92.webp" alt="Peaceful Dreamer Capybara low battery icon concept" width="220" height="160" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta-row">
+              <span class="blog-tag">App Architecture</span>
+              <time datetime="2026-12-04" class="num-ltr">2026-12-04</time>
+            </div>
+            <h3><a href="../blog/battery-friendly-pedometer-android.html">How Offline Health Connect Pedometer Apps Save Android Battery Life</a></h3>
+            <p>No background GPS polling, no constant network beacons, and RAM-only accelerometer animation—why Steppybara runs effortlessly all day.</p>
+            <a href="../blog/battery-friendly-pedometer-android.html" class="blog-read-more">Read guide →</a>
+          </div>
+        </article>
+      </div>
+
+      <div id="blog-empty" class="blog-empty" hidden>
+        <p>No matching articles found. Try clearing your search or selecting All categories.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid footer-grid-4">
+      <div class="footer-brand-col">
+        <div class="brand">
+          <div class="brand-avatar-wrap"><img decoding="async" src="../assets/portrait_7249d7e2.webp" alt="Steppybara mascot portrait" class="brand-icon" width="40" height="40" loading="lazy" /></div>
+          <div class="brand-text"><span class="brand-name">Steppybara</span><span class="brand-tag">Offline walking companion</span></div>
+        </div>
+        <p class="footer-tagline">Walk daily, evolve your Capybara, and keep your health data on your device.</p>
+      </div>
+      <div class="footer-links-col">
+        <h3 class="footer-col-title">Explore</h3>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../blog/index.html">Blog</a></li>
+          <li><a href="../rss.xml">RSS Feed</a></li>
+          <li><a href="../index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h3 class="footer-col-title">Compliance &amp; Policies</h3>
+        <ul>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Service</a></li>
+          <li><a href="../data-safety.html">Data Safety</a></li>
+          <li><a href="../data-deletion.html">Data Deletion</a></li>
+          <li><a href="../health-connect-disclosure.html">Health Connect Disclosure</a></li>
+          <li><a href="../disclaimer.html">Health &amp; Accessibility</a></li>
+        </ul>
+      </div>
+      <div class="footer-support-col">
+        <h3 class="footer-col-title">Support</h3>
+        <div class="support-email-row">
+          <span class="support-email support-pending" data-support-email-text>Support email will be published here before launch.</span>
+          <button type="button" class="copy-email-btn" data-copy-email="" hidden disabled>Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="num-ltr">© 2026 Steppybara. All rights reserved.</p>
+      <p class="footer-note">App works offline • No accounts • No ads</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="../site-config.js" defer></script>
+  <script src="../site.js" defer></script>
+</body>
+</html>

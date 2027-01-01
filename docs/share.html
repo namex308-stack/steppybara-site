@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; worker-src 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Shared Milestone — Steppybara</title>
+  <link rel="canonical" href="https://steppybara.site/share.html" />
+  <meta name="description" content="Steppybara milestone card preview. Stage number is read locally in your browser with zero uploads or tracking." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#1F6E43" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="share">
+  <a class="skip-link" href="#share-main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Steppybara Home">
+        <div class="brand-avatar-wrap">
+          <img decoding="async" src="assets/portrait_7249d7e2.webp" alt="Steppybara mascot portrait" class="brand-icon" width="40" height="40" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Steppybara</span>
+          <span class="brand-tag">Offline Step Companion</span>
+        </div>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#stages">8 Stages</a>
+        <a href="blog/index.html">Blog</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="share-main" class="container">
+    <article class="share-card">
+      <span class="stage-pill num-ltr" id="share-stage-badge">Stage 1 / 8</span>
+      <h1 id="share-stage-title">Little Pebble</h1>
+      <img decoding="async" id="share-stage-img" class="share-stage-art" src="assets/sleep_a_3a38b74a.webp" alt="Steppybara milestone illustration" width="220" height="220" />
+      <p class="share-note" id="share-stage-steps">0+ lifetime steps</p>
+      <p id="share-stage-desc">The beginning of your walking journey together.</p>
+      <p class="share-privacy">Only the stage number (1–8) is read locally in your browser; any extra parameters are ignored and nothing is uploaded.</p>
+      <div class="share-actions">
+        <a class="btn btn-primary" id="share-cta" role="button" tabindex="0" aria-disabled="true">Coming Soon on Google Play</a>
+        <a class="btn btn-secondary" href="index.html#stages">Explore All 8 Stages</a>
+      </div>
+    </article>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="site-config.js" defer></script>
+  <script src="site.js" defer></script>
+</body>
+</html>

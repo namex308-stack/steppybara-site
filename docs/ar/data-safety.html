@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; worker-src 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>أمان البيانات — ستيبيبارا</title>
+  <link rel="canonical" href="https://steppybara.site/ar/data-safety.html" />
+  <link rel="alternate" hreflang="en" href="https://steppybara.site/data-safety.html" />
+  <link rel="alternate" hreflang="ar" href="https://steppybara.site/ar/data-safety.html" />
+  <link rel="alternate" hreflang="x-default" href="https://steppybara.site/data-safety.html" />
+  <meta name="description" content="ملخص أمان البيانات لستيبيبارا: لا تُجمع أو تُشارك بيانات التطبيق، إذن READ_STEPS للقراءة فقط على الجهاز، وبدون إذن INTERNET." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1F6E43" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://steppybara.site/ar/data-safety.html" />
+  <meta property="og:title" content="أمان البيانات — ستيبيبارا" />
+  <meta property="og:description" content="ملخص أمان البيانات لستيبيبارا: صفر بيانات مجمعة أو مشاركة." />
+  <meta property="og:image" content="https://steppybara.site/assets/portrait_7249d7e2.webp" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="أمان البيانات — ستيبيبارا" />
+  <meta name="twitter:description" content="ملخص أمان البيانات لستيبيبارا." />
+  <link rel="stylesheet" href="../styles.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://steppybara.site/ar/" },
+    { "@type": "ListItem", "position": 2, "name": "أمان البيانات — ستيبيبارا", "item": "https://steppybara.site/ar/data-safety.html" }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="مدونة ستيبيبارا RSS" href="../rss-ar.xml" />
+</head>
+<body data-page="data-safety">
+  <a class="skip-link" href="#safety-main">انتقل إلى المحتوى الرئيسي</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="الرئيسية — ستيبيبارا">
+        <div class="brand-avatar-wrap"><img decoding="async" src="../assets/portrait_7249d7e2.webp" alt="شعار الكابيبارا ستيبيبارا" class="brand-icon" width="40" height="40" /></div>
+        <div class="brand-text"><span class="brand-name">ستيبيبارا</span><span class="brand-tag">رفيق الخطوات دون إنترنت</span></div>
+      </a>
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a><a href="blog/index.html">المدونة</a><a href="data-safety.html" aria-current="page">أمان البيانات</a><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">الشروط</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="lang-toggle" href="../data-safety.html" hreflang="en" lang="en" aria-label="Switch language to English">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>English</span>
+        </a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="فتح قائمة التنقل">
+          <span class="menu-bar"></span><span class="menu-bar"></span><span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-links">
+        <a href="index.html">الرئيسية</a><a href="blog/index.html">المدونة</a><a href="data-safety.html">أمان البيانات</a><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">الشروط</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="safety-main" class="standalone-privacy-main">
+    <div class="container">
+      <nav class="breadcrumb-nav" aria-label="مسار التنقل">
+        <ol class="breadcrumb-list"><li><a href="index.html">الرئيسية</a></li><li aria-current="page">أمان البيانات</li></ol>
+      </nav>
+
+      <div class="policy-layout">
+        <aside class="policy-sidebar" aria-label="تنقل الامتثال والسياسات">
+          <p class="policy-sidebar-title">الامتثال والسياسات</p>
+          <nav class="policy-sidebar-nav">
+            <a href="privacy.html">سياسة الخصوصية</a>
+            <a href="terms.html">شروط الاستخدام</a>
+            <a href="data-safety.html" class="is-active">أمان البيانات</a>
+            <a href="data-deletion.html">حذف البيانات</a>
+            <a href="health-connect-disclosure.html">إفصاح Health Connect</a>
+            <a href="disclaimer.html">الصحة وسهولة الوصول</a>
+          </nav>
+        </aside>
+
+        <article class="standalone-policy-card">
+          <div>
+            <span class="modal-eyebrow num-ltr">Google Play Console • ملخص أمان البيانات</span>
+            <h1>تدقيق أمان البيانات والأذونات</h1>
+            <p class="modal-updated num-ltr">التطبيق: Steppybara • التحديث: 2026-12-25</p>
+          </div>
+
+          <div>
+            <p>صُمم ستيبيبارا بحيث تتحقق الخصوصية على مستوى ملف تعريف أندرويد نفسه. يغطي هذا الجدول تطبيق أندرويد؛ أما سجلات استضافة الموقع الاعتيادية فمفصح عنها في <a href="privacy.html">سياسة الخصوصية</a>.</p>
+            <div class="policy-table-wrap">
+              <table class="policy-table">
+                <thead>
+                  <tr><th>حقل أمان البيانات</th><th>الحالة</th><th>التفاصيل</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>البيانات المجمعة</td><td><span class="policy-badge-ok">لا شيء</span></td><td>لا تُجمع أي بيانات شخصية أو صحية أو موقع أو معرفات جهاز خارج الهاتف.</td></tr>
+                  <tr><td>المشاركة مع أطراف ثالثة</td><td><span class="policy-badge-ok">لا شيء</span></td><td>صفر حزم إعلانات أو تحليلات أو تقارير أعطال.</td></tr>
+                  <tr><td>إذن الإنترنت</td><td><span class="policy-badge-ok">محذوف</span></td><td>لا يطلب التطبيق إذن <code class="num-ltr">android.permission.INTERNET</code>.</td></tr>
+                  <tr><td>إذن Health Connect</td><td><span class="policy-badge-ok">للقراءة فقط</span></td><td>يُقرأ <code class="num-ltr">READ_STEPS</code> محلياً لعرض الخطوات وفتح المراحل.</td></tr>
+                  <tr><td>مستشعر التسارع</td><td><span class="policy-badge-ok">ذاكرة مؤقتة فقط</span></td><td>يُستخدم في الذاكرة أثناء فتح التطبيق لتحريك وضعيات المشي.</td></tr>
+                  <tr><td>آلية حذف البيانات</td><td><span class="policy-badge-ok">حذف فوري محلي</span></td><td>امسح تخزين التطبيق أو احذف التطبيق أو ألغِ إذن Health Connect في أي وقت.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <section class="policy-block">
+              <h2>وثائق الامتثال ذات الصلة</h2>
+              <ul class="policy-checklist">
+                <li><a href="privacy.html">سياسة الخصوصية</a> — الإفصاح القانوني الكامل لمتجر Google Play.</li>
+                <li><a href="health-connect-disclosure.html">إفصاح الاستخدام المحدود لـ Health Connect</a> — النطاق الدقيق لإذن <code class="num-ltr">READ_STEPS</code>.</li>
+                <li><a href="data-deletion.html">تعليمات حذف البيانات</a> — خطوات التحكم من إعدادات أندرويد.</li>
+              </ul>
+            </section>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid footer-grid-4">
+      <div class="footer-brand-col">
+        <div class="brand"><div class="brand-avatar-wrap"><img decoding="async" src="../assets/portrait_7249d7e2.webp" alt="شعار الكابيبارا ستيبيبارا" class="brand-icon" width="40" height="40" loading="lazy" /></div><div class="brand-text"><span class="brand-name">ستيبيبارا</span><span class="brand-tag">رفيق مشي دون إنترنت</span></div></div>
+        <p class="footer-tagline">امشِ يومياً، طوّر الكابيبارا الخاص بك، واحتفظ ببياناتك الصحية على جهازك.</p>
+      </div>
+      <div class="footer-links-col"><h3 class="footer-col-title">استكشف</h3><ul><li><a href="index.html">الرئيسية</a></li><li><a href="blog/index.html">المدونة</a></li><li><a href="index.html#stages">8 مراحل تطور</a></li><li><a href="index.html#faq">الأسئلة الشائعة</a></li></ul></div>
+      <div class="footer-links-col"><h3 class="footer-col-title">الامتثال والسياسات</h3><ul><li><a href="privacy.html">سياسة الخصوصية</a></li><li><a href="terms.html">شروط الاستخدام</a></li><li><a href="data-safety.html">أمان البيانات</a></li><li><a href="data-deletion.html">حذف البيانات</a></li><li><a href="health-connect-disclosure.html">إفصاح Health Connect</a></li><li><a href="disclaimer.html">الصحة وسهولة الوصول</a></li></ul></div>
+      <div class="footer-support-col"><h3 class="footer-col-title">الدعم</h3><div class="support-email-row"><span class="support-email support-pending" data-support-email-text>سيُعلن بريد الدعم هنا قبل الإطلاق.</span><button type="button" class="copy-email-btn" data-copy-email="" hidden disabled>نسخ</button></div></div>
+    </div>
+    <div class="container footer-bottom"><p class="num-ltr">© 2026 Steppybara. جميع الحقوق محفوظة.</p><p class="footer-note">التطبيق يعمل دون إنترنت • بدون حسابات • بدون إعلانات</p></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="../site-config.js" defer></script>
+  <script src="../site.js" defer></script>
+</body>
+</html>

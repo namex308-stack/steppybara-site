@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self' 'sha256-Z8IesAHo+oWKW+oROHjRU5roe2xLFcvnzmUvfkFitl8='; style-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'self'; worker-src 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Data Deletion — Steppybara</title>
+  <link rel="canonical" href="https://steppybara.site/data-deletion.html" />
+  <link rel="alternate" hreflang="en" href="https://steppybara.site/data-deletion.html" />
+  <link rel="alternate" hreflang="ar" href="https://steppybara.site/ar/data-deletion.html" />
+  <link rel="alternate" hreflang="x-default" href="https://steppybara.site/data-deletion.html" />
+  <meta name="description" content="How to delete Steppybara local data and revoke Health Connect access. No accounts and no cloud copy of app data." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1F6E43" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://steppybara.site/data-deletion.html" />
+  <meta property="og:title" content="Data Deletion — Steppybara" />
+  <meta property="og:description" content="How to delete Steppybara local data and revoke Health Connect access. No accounts and no cloud copy of app data." />
+  <meta property="og:image" content="https://steppybara.site/assets/portrait_7249d7e2.webp" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://steppybara.site/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Data Deletion — Steppybara",
+      "item": "https://steppybara.site/data-deletion.html"
+    }
+  ]
+}
+  </script>
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+  <meta name="twitter:title" content="Data Deletion — Steppybara" />
+  <meta name="twitter:description" content="How to delete Steppybara local data and revoke Health Connect access. No accounts and no cloud copy of app data." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="Steppybara Blog RSS" href="rss.xml" />
+</head>
+<body data-page="data-deletion">
+  <a class="skip-link" href="#deletion-main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Steppybara Home">
+        <div class="brand-avatar-wrap"><img decoding="async" src="assets/portrait_7249d7e2.webp" alt="Steppybara mascot portrait" class="brand-icon" width="40" height="40" /></div>
+        <div class="brand-text"><span class="brand-name">Steppybara</span><span class="brand-tag">Offline Step Companion</span></div>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="blog/index.html">Blog</a>
+        <a href="data-safety.html">Data Safety</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="lang-toggle" href="ar/data-deletion.html" hreflang="ar" lang="ar" aria-label="Switch language to Arabic">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <span>العربية</span>
+        </a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <span class="menu-bar"></span><span class="menu-bar"></span><span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-links">
+        <a href="index.html">Home</a>
+        <a href="blog/index.html">Blog</a>
+        <a href="data-safety.html">Data Safety</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="deletion-main" class="standalone-privacy-main">
+    <div class="container">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <ol class="breadcrumb-list">
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Data Deletion</li>
+        </ol>
+      </nav>
+
+      <div class="policy-layout">
+        <aside class="policy-sidebar" aria-label="Compliance and Policies Navigation">
+          <p class="policy-sidebar-title">Compliance &amp; Policies</p>
+          <nav class="policy-sidebar-nav">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="data-safety.html">Data Safety</a>
+            <a href="data-deletion.html" class="is-active">Data Deletion</a>
+            <a href="health-connect-disclosure.html">Health Connect Disclosure</a>
+            <a href="disclaimer.html">Health &amp; Accessibility</a>
+          </nav>
+        </aside>
+
+        <article class="standalone-policy-card">
+          <div>
+            <span class="modal-eyebrow num-ltr">Google Play User Data Deletion Policy</span>
+            <h1>Data Deletion &amp; Control</h1>
+            <p class="modal-updated num-ltr">Last Updated: 2026-12-25</p>
+          </div>
+
+          <div>
+            <div class="privacy-summary-box">
+              Steppybara has zero user accounts, zero cloud databases, and zero remote copies of your data. There is no server-side account to delete—you hold full control directly on your Android device.
+            </div>
+            <section class="policy-block">
+              <h2>Option 1: Clear Local App Data</h2>
+              <ol class="policy-checklist">
+                <li>Open <strong>Android Settings</strong> on your device.</li>
+                <li>Go to <strong>Apps → Steppybara → Storage &amp; cache</strong>.</li>
+                <li>Tap <strong>Clear storage</strong> (or Clear data). This immediately deletes your saved step goal, language preference, and unlocked Capybara stages.</li>
+              </ol>
+            </section>
+            <section class="policy-block">
+              <h2>Option 2: Uninstall Steppybara</h2>
+              <p>Uninstalling Steppybara permanently removes all app preferences and local state from your device immediately.</p>
+            </section>
+            <section class="policy-block">
+              <h2>Option 3: Revoke Health Connect Access</h2>
+              <ol class="policy-checklist">
+                <li>Open <strong>Health Connect</strong> (via Android Settings → Security &amp; privacy → Privacy → Health Connect).</li>
+                <li>Select <strong>App permissions → Steppybara</strong>.</li>
+                <li>Toggle off <strong>Steps (Read)</strong>. Your original step history remains safely inside Health Connect unless you delete it there.</li>
+              </ol>
+            </section>
+            <section class="policy-block">
+              <h2>Need Help?</h2>
+              <p>Because Steppybara holds no server-side copy of your app data, there is nothing for us to delete remotely and no account-deletion request is needed. If you have questions about GDPR, CCPA, or local data rights, contact us via the support channel in the footer once published: <span class="support-email support-pending" data-support-email-text>Support email will be published here before launch.</span>.</p>
+            </section>
+          </div>
+
+          
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid footer-grid-4">
+      <div class="footer-brand-col">
+        <div class="brand">
+          <div class="brand-avatar-wrap"><img decoding="async" src="assets/portrait_7249d7e2.webp" alt="Steppybara mascot portrait" class="brand-icon" width="40" height="40" loading="lazy" /></div>
+          <div class="brand-text"><span class="brand-name">Steppybara</span><span class="brand-tag">Offline walking companion</span></div>
+        </div>
+        <p class="footer-tagline">Walk daily, evolve your Capybara, and keep your health data on your device.</p>
+      </div>
+      <div class="footer-links-col">
+        <h3 class="footer-col-title">Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+          <li><a href="index.html#stages">8 Evolution Stages</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h3 class="footer-col-title">Compliance &amp; Policies</h3>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="data-safety.html">Data Safety</a></li>
+          <li><a href="data-deletion.html">Data Deletion</a></li>
+          <li><a href="health-connect-disclosure.html">Health Connect Disclosure</a></li>
+          <li><a href="disclaimer.html">Health &amp; Accessibility</a></li>
+        </ul>
+      </div>
+      <div class="footer-support-col">
+        <h3 class="footer-col-title">Support</h3>
+        <div class="support-email-row">
+          <span class="support-email support-pending" data-support-email-text>Support email will be published here before launch.</span>
+          <button type="button" class="copy-email-btn" data-copy-email="" hidden disabled>Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="num-ltr">© 2026 Steppybara. All rights reserved.</p>
+      <p class="footer-note">App works offline • No accounts • No ads</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="site-config.js" defer></script>
+  <script src="site.js" defer></script>
+</body>
+</html>
