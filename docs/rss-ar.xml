@@ -5,8 +5,36 @@
     <link>https://steppybara.site/ar/blog/</link>
     <description>أدلة عملية حول تتبع الخطوات دون إنترنت، وخدمة Google Health Connect، وعادات المشي اليومية.</description>
     <language>ar</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://steppybara.site/rss-ar.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>علم المشي: كيف تغيّر الخطوات اليومية صحتك؟</title>
+      <link>https://steppybara.site/ar/blog/science-of-walking-daily-steps-health.html</link>
+      <guid isPermaLink="true">https://steppybara.site/ar/blog/science-of-walking-daily-steps-health.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+      <description>كيف يدعم المشي المنتظم صحة القلب والحركة والمزاج والنوم والرفاهية على المدى الطويل.</description>
+    </item>
+    <item>
+      <title>خطوات صغيرة وتغييرات كبيرة: بناء عادة مشي مستدامة</title>
+      <link>https://steppybara.site/ar/blog/small-steps-sustainable-walking-habit.html</link>
+      <guid isPermaLink="true">https://steppybara.site/ar/blog/small-steps-sustainable-walking-habit.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+      <description>نظام عملي للإشارات الصغيرة والتقدم التدريجي والعودة اللطيفة في الأيام الصعبة.</description>
+    </item>
+    <item>
+      <title>لماذا الاستمرارية أهم من الوصول إلى 10,000 خطوة؟</title>
+      <link>https://steppybara.site/ar/blog/consistency-more-than-10000-steps.html</link>
+      <guid isPermaLink="true">https://steppybara.site/ar/blog/consistency-more-than-10000-steps.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+      <description>لماذا يعد 10,000 مرجعاً شائعاً وليس متطلباً عالمياً، ولماذا يهم المشي القابل للتكرار؟</description>
+    </item>
+    <item>
+      <title>سيكولوجية المشي: كيف يحسن الحركة مزاجك؟</title>
+      <link>https://steppybara.site/ar/blog/psychology-walking-mood.html</link>
+      <guid isPermaLink="true">https://steppybara.site/ar/blog/psychology-walking-mood.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+      <description>كيف يمكن للإيقاع والانتباه والضوء والتواصل والشعور بالقدرة أن يجعلوا المشي مريحاً نفسياً.</description>
+    </item>
     <item>
       <title>لماذا تختار عدّاد خطوات لأندرويد دون إنترنت ودون إذن الشبكة</title>
       <link>https://steppybara.site/ar/blog/offline-step-counter-android-privacy.html</link>
